@@ -1,0 +1,346 @@
+# Tradução do PkGUI (Deutsch)
+msgid ""
+msgstr ""
+"Project-Id-Version: pkgui 0.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 00:00+0000\n"
+"PO-Revision-Date: 2026-11-27 00:00+0000\n"
+"Language: de\n"
+"X-Language-Name: Deutsch\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Search packages..."
+msgstr "Pakete, Binaries (z. B. wpctl) oder Abhängigkeiten suchen..."
+
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+msgid "Update All"
+msgstr "Katalog aktualisieren"
+
+msgid "Upgrade All"
+msgstr "Alle aktualisieren"
+
+msgid "Light"
+msgstr "Hell"
+
+msgid "Dark"
+msgstr "Dunkel"
+
+msgid "System"
+msgstr "System"
+
+msgid "Installed"
+msgstr "Installiert"
+
+msgid "Available"
+msgstr "Verfügbar"
+
+msgid "Updates"
+msgstr "Updates"
+
+msgid "Orphans"
+msgstr "Verwaist"
+
+msgid "Installed Packages"
+msgstr "Installierte Pakete"
+
+msgid "Available Packages"
+msgstr "Verfügbare Pakete"
+
+msgid "Available Updates"
+msgstr "Verfügbare Updates"
+
+msgid "Orphan Packages"
+msgstr "Verwaiste Pakete"
+
+msgid "Search Results"
+msgstr "Suchergebnisse"
+
+msgid "Remove All Orphans"
+msgstr "Alle Verwaisten entfernen"
+
+msgid "Install"
+msgstr "Installieren"
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "Reinstall"
+msgstr "Neu installieren"
+
+msgid "Manifest"
+msgstr "Manifest"
+
+msgid "Mark Manual"
+msgstr "Automatik aufheben"
+
+msgid "Mark Auto"
+msgstr "Als Auto markieren"
+
+msgid "Preferences"
+msgstr "Einstellungen"
+
+msgid "Quit"
+msgstr "Beenden"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Description"
+msgstr "Beschreibung"
+
+msgid "Orphan"
+msgstr "Verwaist"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Manual"
+msgstr "Manuell"
+
+msgid "1 click: select · Double click: open details"
+msgstr "1 Klick: auswählen · Doppelklick: Details öffnen"
+
+msgid "1 click: select · Double click: details · first 200"
+msgstr "1 Klick: auswählen · Doppelklick: Details · erste 200"
+
+msgid "No packages found."
+msgstr "Keine Pakete gefunden."
+
+msgid "Search in Available"
+msgstr "In Verfügbar suchen"
+
+msgid "Installed_badge"
+msgstr "✔ Installiert"
+
+msgid "Not installed"
+msgstr "Nicht installiert"
+
+msgid "Automatic dependency"
+msgstr "Automatische Abhängigkeit (Auto)"
+
+msgid "Explicitly installed"
+msgstr "Manuell installiert (Manual)"
+
+msgid "Origin"
+msgstr "Ursprung"
+
+msgid "Categories"
+msgstr "Kategorien"
+
+msgid "Maintainer"
+msgstr "Betreuer"
+
+msgid "License"
+msgstr "Lizenz"
+
+msgid "Architecture"
+msgstr "Architektur"
+
+msgid "Size"
+msgstr "Größe"
+
+msgid "Website"
+msgstr "Webseite"
+
+msgid "Install mode"
+msgstr "Automatik-Status"
+
+msgid "Dependencies"
+msgstr "Abhängigkeiten"
+
+msgid "No dependencies."
+msgstr "Keine Abhängigkeiten."
+
+msgid "Reverse dependencies"
+msgstr "Umgekehrte Abhängigkeiten"
+
+msgid "No packages depend on this one."
+msgstr "Keine Pakete hängen hiervon ab."
+
+msgid "Package Manifest"
+msgstr "Paket-Manifest"
+
+msgid "No manifest recorded for this package yet."
+msgstr "Für dieses Paket ist noch kein Manifest gespeichert."
+
+msgid "Register Manifest Now"
+msgstr "Manifest jetzt erfassen"
+
+msgid "Protected Package"
+msgstr "Geschütztes Paket"
+
+msgid "Simulate Removal"
+msgstr "Entfernung simulieren"
+
+msgid "Simulate Install"
+msgstr "Installation simulieren"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "... and {count} more NOVOS files"
+msgstr "... und {count} weitere NOVOS-Dateien"
+
+msgid "protected"
+msgstr "geschützt"
+
+msgid "Storage: {path}"
+msgstr "Speicherort: {path}"
+
+msgid "Register {name}"
+msgstr "{name} erfassen"
+
+msgid "Filter package or path..."
+msgstr "Paket oder Pfad filtern..."
+
+msgid "All"
+msgstr "Alle"
+
+msgid "No manifests recorded yet."
+msgstr "Noch keine Manifeste gespeichert."
+
+msgid "Manifests are created automatically when installing a package via PkGUI or pkgui install."
+msgstr "Manifeste werden beim Installieren über PkGUI oder `pkgui install` automatisch angelegt."
+
+msgid "Appearance"
+msgstr "Erscheinungsbild"
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "Remove {name}"
+msgstr "{name} entfernen"
+
+msgid "Confirm Removal"
+msgstr "Entfernung bestätigen"
+
+msgid "Are you sure you want to remove '{name}'?"
+msgstr "Möchten Sie das Paket '{name}' wirklich entfernen?"
+
+msgid "Removing (NOVOS): {novos} · Preserved (PARTILHADOS): {part} · $HOME intact: {home}"
+msgstr "Entfernt (NOVOS): {novos} · Bewahrt (PARTILHADOS): {part} · $HOME intakt: {home}"
+
+msgid "Cascade removal warning!"
+msgstr "Warnung vor Kaskaden-Entfernung!"
+
+msgid "pkg delete will also remove {count} reverse-dependent package(s):"
+msgstr "`pkg delete` entfernt zusätzlich {count} abhängige(s) Paket(e):"
+
+msgid "Critical desktop/driver packages affected:"
+msgstr "Kritische Desktop-/Treiberpakete betroffen:"
+
+msgid "I understand the cascade impact and want to continue"
+msgstr "Ich verstehe die Kaskaden-Auswirkung und möchte fortfahren"
+
+msgid "Tip: To protect a dependency from pkg autoremove, mark it as Manual (pkg set -A 0)."
+msgstr "Tipp: Um ein Paket vor `pkg autoremove` zu schützen, setzen Sie es auf Manuell (`pkg set -A 0`)."
+
+msgid "Elapsed time: {secs}s"
+msgstr "Verstrichene Zeit: {secs}s"
+
+msgid "Loading available packages..."
+msgstr "Verfügbare Pakete werden geladen..."
+
+msgid "Querying FreeBSD repository catalog..."
+msgstr "FreeBSD-Repository-Katalog wird abgefragt..."
+
+msgid "Synchronizing FreeBSD repositories..."
+msgstr "FreeBSD-Repositories werden synchronisiert..."
+
+msgid "Repositories synchronized."
+msgstr "Repositories synchronisiert."
+
+msgid "Upgrading all packages..."
+msgstr "Alle Pakete werden aktualisiert..."
+
+msgid "Packages upgraded successfully."
+msgstr "Pakete erfolgreich aktualisiert."
+
+msgid "Installing {name}..."
+msgstr "{name} wird installiert..."
+
+msgid "Simulating installation of {name}..."
+msgstr "Installation von {name} wird simuliert..."
+
+msgid "Reinstalling {name}..."
+msgstr "{name} wird neu installiert..."
+
+msgid "Removing {name}..."
+msgstr "{name} wird entfernt..."
+
+msgid "Simulating removal of {name}..."
+msgstr "Entfernung von {name} wird simuliert..."
+
+msgid "Removing orphan packages..."
+msgstr "Verwaiste Pakete werden entfernt..."
+
+msgid "Orphan packages removed."
+msgstr "Verwaiste Pakete entfernt."
+
+msgid "{name} marked as Manual (automatic=0)."
+msgstr "{name} als Manuell markiert (automatic=0)."
+
+msgid "{name} marked as Automatic (automatic=1)."
+msgstr "{name} als Automatisch markiert (automatic=1)."
+
+msgid "Manifest registered for {name}: {novos} NOVOS, {part} PARTILHADOS."
+msgstr "Manifest für {name} erfasst: {novos} NOVOS, {part} PARTILHADOS."
+
+msgid "{name} is essential for the system and cannot be removed."
+msgstr "Das Paket '{name}' ist systemrelevant und kann nicht entfernt werden."
+
+msgid "{name} removed."
+msgstr "{name} entfernt."
+
+msgid "Reads language catalogs directly from po/*.po"
+msgstr "Liest Sprachkataloge direkt aus po/*.po"
+
+msgid "Manual (man)"
+msgstr "Handbuch (man)"
+
+msgid "System command (e.g. uname, nc)..."
+msgstr "Lokaler Befehl (z. B. uname, nc)..."
+
+msgid "Open"
+msgstr "Öffnen"
+
+msgid "Filter in manual..."
+msgstr "Im Handbuch filtern..."
+
+msgid "No manual pages found in this package."
+msgstr "Dieses Paket enthält keine eigenen Handbuchseiten. Oben können Sie einen installierten Befehl abfragen (z. B. uname, nc)."
+
+msgid "No matching lines in this manual."
+msgstr "Keine passenden Zeilen in diesem Handbuch."
+
+msgid "Invalid manual query: '{query}'"
+msgstr "Ungültige Handbuchabfrage: '{query}'"
+
+msgid "No local manual page installed for '{title}'."
+msgstr "Keine lokale Handbuchseite für '{title}' installiert."
+
+msgid "Related local manual entries:"
+msgstr "Verwandte lokale Handbucheinträge:"
+
+msgid "Simulation"
+msgstr "Simulation"
+
+msgid "Simulate Reinstall"
+msgstr "Neuinstallation simulieren"
+
+msgid "Update"
+msgstr "Aktualisieren"
+
+msgid "Simulate Update"
+msgstr "Aktualisierung simulieren"
+
+msgid "[Simulation] {action}"
+msgstr "[Simulation] {action}"
+

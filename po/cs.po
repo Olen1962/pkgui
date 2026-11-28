@@ -1,0 +1,347 @@
+# Tradução do PkGUI (Čeština)
+msgid ""
+msgstr ""
+"Project-Id-Version: pkgui 0.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 00:00+0000\n"
+"PO-Revision-Date: 2026-11-27 00:00+0000\n"
+"Language: cs\n"
+"X-Language-Name: Čeština\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
+
+msgid "Search packages..."
+msgstr "Hledat balíčky, binární soubory (např. wpctl) nebo závislosti..."
+
+msgid "Refresh"
+msgstr "Obnovit"
+
+msgid "Update All"
+msgstr "Aktualizovat katalog"
+
+msgid "Upgrade All"
+msgstr "Aktualizovat vše"
+
+msgid "Light"
+msgstr "Světlý"
+
+msgid "Dark"
+msgstr "Tmavý"
+
+msgid "System"
+msgstr "Systémový"
+
+msgid "Installed"
+msgstr "Nainstalované"
+
+msgid "Available"
+msgstr "Dostupné"
+
+msgid "Updates"
+msgstr "Aktualizace"
+
+msgid "Orphans"
+msgstr "Osiřelé"
+
+msgid "Installed Packages"
+msgstr "Nainstalované balíčky"
+
+msgid "Available Packages"
+msgstr "Dostupné balíčky"
+
+msgid "Available Updates"
+msgstr "Dostupné aktualizace"
+
+msgid "Orphan Packages"
+msgstr "Osiřelé balíčky"
+
+msgid "Search Results"
+msgstr "Výsledky hledání"
+
+msgid "Remove All Orphans"
+msgstr "Odebrat všechny osiřelé"
+
+msgid "Install"
+msgstr "Nainstalovat"
+
+msgid "Remove"
+msgstr "Odebrat"
+
+msgid "Reinstall"
+msgstr "Přeinstalovat"
+
+msgid "Manifest"
+msgstr "Manifest"
+
+msgid "Mark Manual"
+msgstr "Označit jako ruční"
+
+msgid "Mark Auto"
+msgstr "Označit jako auto"
+
+msgid "Preferences"
+msgstr "Předvolby"
+
+msgid "Quit"
+msgstr "Ukončit"
+
+msgid "Name"
+msgstr "Název"
+
+msgid "Description"
+msgstr "Popis"
+
+msgid "Orphan"
+msgstr "Osiřelý"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Manual"
+msgstr "Ruční"
+
+msgid "1 click: select · Double click: open details"
+msgstr "1 klik: vybrat · Dvojklik: podrobnosti"
+
+msgid "1 click: select · Double click: details · first 200"
+msgstr "1 klik: vybrat · Dvojklik: podrobnosti · prvních 200"
+
+msgid "No packages found."
+msgstr "Nebyly nalezeny žádné balíčky."
+
+msgid "Search in Available"
+msgstr "Hledat v Dostupných"
+
+msgid "Installed_badge"
+msgstr "✔ Nainstalováno"
+
+msgid "Not installed"
+msgstr "Nenainstalováno"
+
+msgid "Automatic dependency"
+msgstr "Automatická závislost (Auto)"
+
+msgid "Explicitly installed"
+msgstr "Nainstalováno ručně (Manual)"
+
+msgid "Origin"
+msgstr "Původ"
+
+msgid "Categories"
+msgstr "Kategorie"
+
+msgid "Maintainer"
+msgstr "Správce"
+
+msgid "License"
+msgstr "Licence"
+
+msgid "Architecture"
+msgstr "Architektura"
+
+msgid "Size"
+msgstr "Velikost"
+
+msgid "Website"
+msgstr "Webová stránka"
+
+msgid "Install mode"
+msgstr "Režim instalace"
+
+msgid "Dependencies"
+msgstr "Závislosti"
+
+msgid "No dependencies."
+msgstr "Žádné závislosti."
+
+msgid "Reverse dependencies"
+msgstr "Obrácené závislosti"
+
+msgid "No packages depend on this one."
+msgstr "Žádný balíček na tomto nezávisí."
+
+msgid "Package Manifest"
+msgstr "Manifest balíčku"
+
+msgid "No manifest recorded for this package yet."
+msgstr "Pro tento balíček zatím není uložen manifest."
+
+msgid "Register Manifest Now"
+msgstr "Zaregistrovat manifest"
+
+msgid "Protected Package"
+msgstr "Chráněný balíček"
+
+msgid "Simulate Removal"
+msgstr "Simulovat odebrání"
+
+msgid "Simulate Install"
+msgstr "Simulovat instalaci"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Close"
+msgstr "Zavřít"
+
+msgid "... and {count} more NOVOS files"
+msgstr "... a dalších {count} souborů NOVOS"
+
+msgid "protected"
+msgstr "chráněno"
+
+msgid "Storage: {path}"
+msgstr "Úložiště: {path}"
+
+msgid "Register {name}"
+msgstr "Registrovat {name}"
+
+msgid "Filter package or path..."
+msgstr "Filtrovat balíček nebo cestu..."
+
+msgid "All"
+msgstr "Vše"
+
+msgid "No manifests recorded yet."
+msgstr "Zatím nebyly zaznamenány žádné manifesty."
+
+msgid "Manifests are created automatically when installing a package via PkGUI or pkgui install."
+msgstr "Manifesty se vytvářejí automaticky při instalaci přes PkGUI nebo `pkgui install`."
+
+msgid "Appearance"
+msgstr "Vzhled"
+
+msgid "Language"
+msgstr "Jazyk"
+
+msgid "Remove {name}"
+msgstr "Odebrat {name}"
+
+msgid "Confirm Removal"
+msgstr "Potvrdit odebrání"
+
+msgid "Are you sure you want to remove '{name}'?"
+msgstr "Opravdu chcete odebrat balíček '{name}'?"
+
+msgid "Removing (NOVOS): {novos} · Preserved (PARTILHADOS): {part} · $HOME intact: {home}"
+msgstr "K odebrání (NOVOS): {novos} · Zachováno (PARTILHADOS): {part} · $HOME nedotčeno: {home}"
+
+msgid "Cascade removal warning!"
+msgstr "Varování před kaskádovým odebráním!"
+
+msgid "pkg delete will also remove {count} reverse-dependent package(s):"
+msgstr "`pkg delete` rovněž kaskádově odebere {count} závislých balíčků:"
+
+msgid "Critical desktop/driver packages affected:"
+msgstr "Zasažené kritické balíčky prostředí/ovladačů:"
+
+msgid "I understand the cascade impact and want to continue"
+msgstr "Rozumím kaskádovému dopadu a chci pokračovat"
+
+msgid "Tip: To protect a dependency from pkg autoremove, mark it as Manual (pkg set -A 0)."
+msgstr "Tip: chcete-li závislost ochránit před `pkg autoremove`, označte ji jako Ruční (`pkg set -A 0`)."
+
+msgid "Elapsed time: {secs}s"
+msgstr "Uplynulo: {secs}s"
+
+msgid "Loading available packages..."
+msgstr "Načítání dostupných balíčků..."
+
+msgid "Querying FreeBSD repository catalog..."
+msgstr "Dotazování katalogu repozitářů FreeBSD (`pkg rquery`)..."
+
+msgid "Synchronizing FreeBSD repositories..."
+msgstr "Synchronizace repozitářů FreeBSD..."
+
+msgid "Repositories synchronized."
+msgstr "Repozitáře synchronizovány."
+
+msgid "Upgrading all packages..."
+msgstr "Aktualizace všech balíčků..."
+
+msgid "Packages upgraded successfully."
+msgstr "Balíčky byly úspěšně aktualizovány."
+
+msgid "Installing {name}..."
+msgstr "Instalace {name}..."
+
+msgid "Simulating installation of {name}..."
+msgstr "Simulace instalace {name}..."
+
+msgid "Reinstalling {name}..."
+msgstr "Přeinstalace {name}..."
+
+msgid "Removing {name}..."
+msgstr "Odebírání {name}..."
+
+msgid "Simulating removal of {name}..."
+msgstr "Simulace odebrání {name}..."
+
+msgid "Removing orphan packages..."
+msgstr "Odebírání osiřelých balíčků..."
+
+msgid "Orphan packages removed."
+msgstr "Osiřelé balíčky odebrány."
+
+msgid "{name} marked as Manual (automatic=0)."
+msgstr "{name} označen jako Ruční (automatic=0)."
+
+msgid "{name} marked as Automatic (automatic=1)."
+msgstr "{name} označen jako Automatický (automatic=1)."
+
+msgid "Manifest registered for {name}: {novos} NOVOS, {part} PARTILHADOS."
+msgstr "Manifest pro {name} zaregistrován: {novos} NOVOS, {part} PARTILHADOS."
+
+msgid "{name} is essential for the system and cannot be removed."
+msgstr "Balíček '{name}' je pro systém nezbytný a nelze jej odebrat."
+
+msgid "{name} removed."
+msgstr "{name} odebrán."
+
+msgid "Reads language catalogs directly from po/*.po"
+msgstr "Načítá jazykové katalogy přímo z po/*.po"
+
+msgid "Manual (man)"
+msgstr "Manuál (man)"
+
+msgid "System command (e.g. uname, nc)..."
+msgstr "Místní příkaz (např. uname, nc)..."
+
+msgid "Open"
+msgstr "Otevřít"
+
+msgid "Filter in manual..."
+msgstr "Filtrovat v manuálu..."
+
+msgid "No manual pages found in this package."
+msgstr "Tento balíček neobsahuje vlastní manuálové stránky. Výše můžete zobrazit libovolný místní příkaz (např. uname, nc)."
+
+msgid "No matching lines in this manual."
+msgstr "V tomto manuálu nebyly nalezeny žádné odpovídající řádky."
+
+msgid "Invalid manual query: '{query}'"
+msgstr "Neplatný dotaz na manuál: '{query}'"
+
+msgid "No local manual page installed for '{title}'."
+msgstr "Pro '{title}' není nainstalována žádná místní manuálová stránka."
+
+msgid "Related local manual entries:"
+msgstr "Související místní položky manuálu:"
+
+msgid "Simulation"
+msgstr "Simulace"
+
+msgid "Simulate Reinstall"
+msgstr "Simulovat přeinstalaci"
+
+msgid "Update"
+msgstr "Aktualizovat"
+
+msgid "Simulate Update"
+msgstr "Simulovat aktualizaci"
+
+msgid "[Simulation] {action}"
+msgstr "[Simulace] {action}"
+

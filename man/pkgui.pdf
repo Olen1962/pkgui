@@ -1,0 +1,4959 @@
+%PDF-1.1
+1 0 obj
+<<
+>>
+endobj
+3 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F0
+/BaseFont /Times-Roman
+>>
+endobj
+4 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F1
+/BaseFont /Times-Bold
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/BaseFont /Times-Italic
+>>
+endobj
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F3
+/BaseFont /Times-BoldItalic
+>>
+endobj
+7 0 obj
+<<
+/Length 8 0 R
+>>
+stream
+BT
+/F1 11 Tf
+68.024 702.988 Td
+(NAME) Tj
+ET
+BT
+/F1 11 Tf
+68.024 687.599 Td
+(pkgui) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+97.680 687.599 Td
+(-) Tj
+ET
+BT
+/F0 11 Tf
+104.093 687.599 Td
+(graphical) Tj
+ET
+BT
+/F0 11 Tf
+147.774 687.599 Td
+(FreeBSD) Tj
+ET
+BT
+/F0 11 Tf
+191.466 687.599 Td
+(pkg) Tj
+ET
+BT
+/F0 11 Tf
+210.716 687.599 Td
+(software) Tj
+ET
+BT
+/F0 11 Tf
+251.339 687.599 Td
+(manager) Tj
+ET
+BT
+/F0 11 Tf
+291.962 687.599 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+310.596 687.599 Td
+(atomic) Tj
+ET
+BT
+/F0 11 Tf
+343.288 687.599 Td
+(manifest) Tj
+ET
+BT
+/F0 11 Tf
+383.922 687.599 Td
+(auditor) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 656.821 Td
+(SYNOPSIS) Tj
+ET
+BT
+/F1 11 Tf
+68.024 641.432 Td
+(pkgui) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+97.680 641.432 Td
+([) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+101.343 641.432 Td
+(--dry-run) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+145.948 641.432 Td
+(]) Tj
+ET
+BT
+/F0 11 Tf
+152.361 641.432 Td
+([) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+156.024 641.432 Td
+(--elevate) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+198.473 641.432 Td
+(mode) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+222.299 641.432 Td
+(]) Tj
+ET
+BT
+/F0 11 Tf
+228.712 641.432 Td
+([) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+232.375 641.432 Td
+(--manifest-dir) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+300.498 641.432 Td
+(dir) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+313.335 641.432 Td
+(]) Tj
+ET
+BT
+/F0 11 Tf
+319.748 641.432 Td
+([) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+323.411 641.432 Td
+(--tema) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+356.697 641.432 Td
+(theme) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+382.965 641.432 Td
+(]) Tj
+ET
+BT
+/F0 11 Tf
+389.378 641.432 Td
+([) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+393.041 641.432 Td
+(gui) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+407.715 641.432 Td
+(]) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 626.043 Td
+(pkgui) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+97.680 626.043 Td
+([) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+101.343 626.043 Td
+(global-options) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+165.517 626.043 Td
+(]) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+171.930 626.043 Td
+(install) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+203.412 626.043 Td
+(package) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+242.814 626.043 Td
+([) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+246.477 626.043 Td
+(--home-config) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+314.600 626.043 Td
+(pattern) Tj
+ET
+BT
+/F2 11 Tf
+349.129 626.043 Td
+(...) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+357.379 626.043 Td
+(]) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 610.654 Td
+(pkgui) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+97.680 610.654 Td
+([) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+101.343 610.654 Td
+(global-options) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+165.517 610.654 Td
+(]) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+171.930 610.654 Td
+(remove) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+209.495 610.654 Td
+(package) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 595.265 Td
+(pkgui) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+97.680 595.265 Td
+([) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+101.343 595.265 Td
+(global-options) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+165.517 595.265 Td
+(]) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+171.930 595.265 Td
+(set-auto) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+211.948 595.265 Td
+(package) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+251.350 595.265 Td
+([) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+255.013 595.265 Td
+(--auto) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+283.118 595.265 Td
+(]) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 579.876 Td
+(pkgui) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+97.680 579.876 Td
+([) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+101.343 579.876 Td
+(global-options) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+165.517 579.876 Td
+(]) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+171.930 579.876 Td
+(info) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+193.017 579.876 Td
+(package) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 549.098 Td
+(DESCRIPTION) Tj
+ET
+BT
+/F1 11 Tf
+68.024 533.709 Td
+(pkgui) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+97.680 533.709 Td
+(\(PkGUI\)) Tj
+ET
+BT
+/F0 11 Tf
+138.919 533.709 Td
+(is) Tj
+ET
+BT
+/F0 11 Tf
+149.006 533.709 Td
+(a) Tj
+ET
+BT
+/F0 11 Tf
+156.640 533.709 Td
+(native) Tj
+ET
+BT
+/F0 11 Tf
+186.274 533.709 Td
+(Rust) Tj
+ET
+BT
+/F0 11 Tf
+209.198 533.709 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+227.832 533.709 Td
+(egui\(3\)) Tj
+ET
+BT
+/F0 11 Tf
+262.350 533.709 Td
+(desktop) Tj
+ET
+BT
+/F0 11 Tf
+299.321 533.709 Td
+(software) Tj
+ET
+BT
+/F0 11 Tf
+339.944 533.709 Td
+(manager) Tj
+ET
+BT
+/F0 11 Tf
+380.567 533.709 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+399.201 533.709 Td
+(command-line) Tj
+ET
+BT
+/F0 11 Tf
+465.498 533.709 Td
+(utility) Tj
+ET
+BT
+/F0 11 Tf
+494.538 533.709 Td
+(built) Tj
+ET
+BT
+/F0 11 Tf
+517.462 533.709 Td
+(on) Tj
+ET
+BT
+/F0 11 Tf
+531.212 533.709 Td
+(top) Tj
+ET
+BT
+/F0 11 Tf
+68.024 518.320 Td
+(of) Tj
+ET
+BT
+/F0 11 Tf
+79.937 518.320 Td
+(FreeBSD) Tj
+ET
+BT
+/F0 11 Tf
+123.629 518.320 Td
+(pkg\(8\).) Tj
+ET
+BT
+/F0 11 Tf
+161.205 518.320 Td
+(It) Tj
+ET
+BT
+/F0 11 Tf
+170.676 518.320 Td
+(tracks) Tj
+ET
+BT
+/F0 11 Tf
+199.694 518.320 Td
+(every) Tj
+ET
+BT
+/F0 11 Tf
+226.875 518.320 Td
+(file) Tj
+ET
+BT
+/F0 11 Tf
+244.288 518.320 Td
+(installed) Tj
+ET
+BT
+/F0 11 Tf
+284.317 518.320 Td
+(by) Tj
+ET
+BT
+/F0 11 Tf
+298.067 518.320 Td
+(managed) Tj
+ET
+BT
+/F0 11 Tf
+340.527 518.320 Td
+(packages) Tj
+ET
+BT
+/F0 11 Tf
+383.592 518.320 Td
+(using) Tj
+ET
+BT
+/F0 11 Tf
+410.179 518.320 Td
+(atomic) Tj
+ET
+BT
+/F0 11 Tf
+442.871 518.320 Td
+(JSON) Tj
+ET
+BT
+/F0 11 Tf
+471.900 518.320 Td
+(manifests,) Tj
+ET
+BT
+/F0 11 Tf
+68.024 502.931 Td
+(classifying) Tj
+ET
+BT
+/F0 11 Tf
+118.437 502.931 Td
+(paths) Tj
+ET
+BT
+/F0 11 Tf
+144.408 502.931 Td
+(into) Tj
+ET
+BT
+/F0 11 Tf
+164.274 502.931 Td
+(exclusive) Tj
+ET
+BT
+/F0 11 Tf
+208.571 502.931 Td
+(\() Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+212.234 502.931 Td
+(NOVOS) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+251.350 502.931 Td
+(\)) Tj
+ET
+BT
+/F0 11 Tf
+257.763 502.931 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+276.397 502.931 Td
+(shared) Tj
+ET
+BT
+/F0 11 Tf
+307.857 502.931 Td
+(\() Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+311.520 502.931 Td
+(PARTILHADOS) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+392.194 502.931 Td
+(\)) Tj
+ET
+BT
+/F0 11 Tf
+398.607 502.931 Td
+(resources) Tj
+ET
+BT
+/F0 11 Tf
+442.893 502.931 Td
+(while) Tj
+ET
+BT
+/F0 11 Tf
+470.085 502.931 Td
+(strictly) Tj
+ET
+BT
+/F0 11 Tf
+503.393 502.931 Td
+(protecting) Tj
+ET
+BT
+/F0 11 Tf
+68.024 487.542 Td
+(user) Tj
+ET
+BT
+/F0 11 Tf
+89.100 487.542 Td
+(files) Tj
+ET
+BT
+/F0 11 Tf
+110.792 487.542 Td
+(inside) Tj
+ET
+BT
+/F0 11 Tf
+139.821 487.542 Td
+($HOME.) Tj
+ET
+BT
+/F0 11 Tf
+68.024 456.764 Td
+(When) Tj
+ET
+BT
+/F0 11 Tf
+97.042 456.764 Td
+(invoked) Tj
+ET
+BT
+/F0 11 Tf
+135.234 456.764 Td
+(without) Tj
+ET
+BT
+/F0 11 Tf
+171.600 456.764 Td
+(a) Tj
+ET
+BT
+/F0 11 Tf
+179.234 456.764 Td
+(subcommand,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+243.397 456.764 Td
+(pkgui) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+273.053 456.764 Td
+(starts) Tj
+ET
+BT
+/F0 11 Tf
+299.024 456.764 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+315.216 456.764 Td
+(graphical) Tj
+ET
+BT
+/F0 11 Tf
+358.897 456.764 Td
+(desktop) Tj
+ET
+BT
+/F0 11 Tf
+395.868 456.764 Td
+(interface.) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 425.986 Td
+(OPTIONS) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 410.597 Td
+(The) Tj
+ET
+BT
+/F0 11 Tf
+87.879 410.597 Td
+(following) Tj
+ET
+BT
+/F0 11 Tf
+133.408 410.597 Td
+(global) Tj
+ET
+BT
+/F0 11 Tf
+163.658 410.597 Td
+(options) Tj
+ET
+BT
+/F0 11 Tf
+198.803 410.597 Td
+(apply) Tj
+ET
+BT
+/F0 11 Tf
+225.995 410.597 Td
+(to) Tj
+ET
+BT
+/F0 11 Tf
+237.303 410.597 Td
+(both) Tj
+ET
+BT
+/F0 11 Tf
+259.611 410.597 Td
+(GUI) Tj
+ET
+BT
+/F0 11 Tf
+281.908 410.597 Td
+(startup) Tj
+ET
+BT
+/F0 11 Tf
+314.600 410.597 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+333.234 410.597 Td
+(CLI) Tj
+ET
+BT
+/F0 11 Tf
+353.705 410.597 Td
+(subcommands:) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 379.819 Td
+(--dry-run) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 364.430 Td
+(Simulate) Tj
+ET
+BT
+/F0 11 Tf
+109.890 364.430 Td
+(package) Tj
+ET
+BT
+/F0 11 Tf
+148.676 364.430 Td
+(operations) Tj
+ET
+BT
+/F0 11 Tf
+197.252 364.430 Td
+(via) Tj
+ET
+BT
+/F0 11 Tf
+213.444 364.430 Td
+(`pkg) Tj
+ET
+BT
+/F0 11 Tf
+236.357 364.430 Td
+(-n') Tj
+ET
+BT
+/F0 11 Tf
+251.933 364.430 Td
+(without) Tj
+ET
+BT
+/F0 11 Tf
+288.299 364.430 Td
+(altering) Tj
+ET
+BT
+/F0 11 Tf
+324.654 364.430 Td
+(installed) Tj
+ET
+BT
+/F0 11 Tf
+364.683 364.430 Td
+(packages,) Tj
+ET
+BT
+/F0 11 Tf
+410.498 364.430 Td
+(system) Tj
+ET
+BT
+/F0 11 Tf
+443.806 364.430 Td
+(files,) Tj
+ET
+BT
+/F0 11 Tf
+468.248 364.430 Td
+(or) Tj
+ET
+BT
+/F0 11 Tf
+480.161 364.430 Td
+(JSON) Tj
+ET
+BT
+/F0 11 Tf
+68.024 349.041 Td
+(manifests.) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 318.263 Td
+(--elevate) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+110.473 318.263 Td
+(mode) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 302.874 Td
+(Select) Tj
+ET
+BT
+/F0 11 Tf
+97.658 302.874 Td
+(privilege) Tj
+ET
+BT
+/F0 11 Tf
+139.513 302.874 Td
+(escalation) Tj
+ET
+BT
+/F0 11 Tf
+186.252 302.874 Td
+(backend) Tj
+ET
+BT
+/F0 11 Tf
+225.654 302.874 Td
+(for) Tj
+ET
+BT
+/F0 11 Tf
+241.230 302.874 Td
+(write) Tj
+ET
+BT
+/F0 11 Tf
+266.585 302.874 Td
+(operations.) Tj
+ET
+BT
+/F0 11 Tf
+320.661 302.874 Td
+(Supported) Tj
+ET
+BT
+/F0 11 Tf
+368.632 302.874 Td
+(values) Tj
+ET
+BT
+/F0 11 Tf
+399.487 302.874 Td
+(are:) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+418.726 302.874 Td
+(auto) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+442.255 302.874 Td
+(\(default;) Tj
+ET
+BT
+/F0 11 Tf
+482.273 302.874 Td
+(prefers) Tj
+ET
+BT
+/F0 11 Tf
+68.024 287.485 Td
+(pkexec\(1\),) Tj
+ET
+BT
+/F0 11 Tf
+117.502 287.485 Td
+(then) Tj
+ET
+BT
+/F0 11 Tf
+139.194 287.485 Td
+(doas\(1\),) Tj
+ET
+BT
+/F0 11 Tf
+177.683 287.485 Td
+(then) Tj
+ET
+BT
+/F0 11 Tf
+199.375 287.485 Td
+(sudo\(8\)\),) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+242.143 287.485 Td
+(root) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+261.690 287.485 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+267.190 287.485 Td
+(pkexec) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+299.574 287.485 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+305.074 287.485 Td
+(doas) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+326.469 287.485 Td
+(,) Tj
+ET
+BT
+/F0 11 Tf
+331.969 287.485 Td
+(and) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+350.603 287.485 Td
+(sudo) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+372.614 287.485 Td
+(.) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 256.707 Td
+(--manifest-dir) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+136.147 256.707 Td
+(dir) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 241.318 Td
+(Override) Tj
+ET
+BT
+/F0 11 Tf
+109.868 241.318 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+126.060 241.318 Td
+(directory) Tj
+ET
+BT
+/F0 11 Tf
+168.520 241.318 Td
+(where) Tj
+ET
+BT
+/F0 11 Tf
+198.143 241.318 Td
+(package) Tj
+ET
+BT
+/F0 11 Tf
+236.929 241.318 Td
+(manifest) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+277.563 241.318 Td
+(*.json) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+306.900 241.318 Td
+(files) Tj
+ET
+BT
+/F0 11 Tf
+328.592 241.318 Td
+(are) Tj
+ET
+BT
+/F0 11 Tf
+344.773 241.318 Td
+(read) Tj
+ET
+BT
+/F0 11 Tf
+366.454 241.318 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+385.088 241.318 Td
+(written.) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 210.540 Td
+(--tema) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+101.310 210.540 Td
+(theme) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 195.151 Td
+(Select) Tj
+ET
+BT
+/F0 11 Tf
+97.658 195.151 Td
+(initial) Tj
+ET
+BT
+/F0 11 Tf
+126.082 195.151 Td
+(GUI) Tj
+ET
+BT
+/F0 11 Tf
+148.379 195.151 Td
+(appearance:) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+203.654 195.151 Td
+(claro) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+230.230 195.151 Td
+(\(light\),) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+263.230 195.151 Td
+(escuro) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+296.527 195.151 Td
+(\(dark\),) Tj
+ET
+BT
+/F0 11 Tf
+328.900 195.151 Td
+(or) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+340.813 195.151 Td
+(sistema) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+378.389 195.151 Td
+(\(system\).) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 164.373 Td
+(COMMANDS) Tj
+ET
+BT
+/F1 11 Tf
+68.024 148.984 Td
+(gui) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 133.595 Td
+(Start) Tj
+ET
+BT
+/F0 11 Tf
+91.553 133.595 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+107.745 133.595 Td
+(graphical) Tj
+ET
+BT
+/F0 11 Tf
+151.426 133.595 Td
+(egui\(3\)) Tj
+ET
+BT
+/F0 11 Tf
+185.944 133.595 Td
+(interface) Tj
+ET
+BT
+/F0 11 Tf
+227.172 133.595 Td
+(\(default) Tj
+ET
+BT
+/F0 11 Tf
+264.132 133.595 Td
+(action) Tj
+ET
+BT
+/F0 11 Tf
+293.766 133.595 Td
+(when) Tj
+ET
+BT
+/F0 11 Tf
+320.342 133.595 Td
+(no) Tj
+ET
+BT
+/F0 11 Tf
+334.092 133.595 Td
+(subcommand) Tj
+ET
+BT
+/F0 11 Tf
+395.505 133.595 Td
+(is) Tj
+ET
+BT
+/F0 11 Tf
+405.592 133.595 Td
+(specified\).) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 102.817 Td
+(install) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+99.506 102.817 Td
+(package) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+138.908 102.817 Td
+([) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+142.571 102.817 Td
+(--home-config) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+210.694 102.817 Td
+(pattern) Tj
+ET
+BT
+/F2 11 Tf
+245.223 102.817 Td
+(...) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+253.473 102.817 Td
+(]) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 739.233 Td
+(PKGUI\(1\)) Tj
+ET
+BT
+/F0 11 Tf
+223.652 739.233 Td
+(FreeBSD) Tj
+ET
+BT
+/F0 11 Tf
+267.344 739.233 Td
+(General) Tj
+ET
+BT
+/F0 11 Tf
+304.909 739.233 Td
+(Commands) Tj
+ET
+BT
+/F0 11 Tf
+357.775 739.233 Td
+(Manual) Tj
+ET
+BT
+/F0 11 Tf
+497.827 739.233 Td
+(PKGUI\(1\)) Tj
+ET
+BT
+/F0 11 Tf
+68.024 36.245 Td
+(FreeBSD) Tj
+ET
+BT
+/F0 11 Tf
+263.670 36.245 Td
+(November) Tj
+ET
+BT
+/F0 11 Tf
+312.851 36.245 Td
+(27,) Tj
+ET
+BT
+/F0 11 Tf
+329.351 36.245 Td
+(2026) Tj
+ET
+BT
+/F0 11 Tf
+497.827 36.245 Td
+(PKGUI\(1\)) Tj
+ET
+endstream
+endobj
+8 0 obj
+12363
+endobj
+9 0 obj
+<<
+/ProcSet [/PDF /Text]
+/Font <<
+/F0 3 0 R
+/F1 4 0 R
+/F2 5 0 R
+/F3 6 0 R
+>>
+>>
+endobj
+10 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/Resources 9 0 R
+/Contents 7 0 R
+>>
+endobj
+11 0 obj
+<<
+/Length 12 0 R
+>>
+stream
+BT
+/F0 11 Tf
+68.024 702.988 Td
+(Install) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+98.274 702.988 Td
+(package) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+137.676 702.988 Td
+(via) Tj
+ET
+BT
+/F0 11 Tf
+153.868 702.988 Td
+(pkg-install\(8\),) Tj
+ET
+BT
+/F0 11 Tf
+219.252 702.988 Td
+(inspect) Tj
+ET
+BT
+/F0 11 Tf
+253.165 702.988 Td
+(its) Tj
+ET
+BT
+/F0 11 Tf
+266.310 702.988 Td
+(installed) Tj
+ET
+BT
+/F0 11 Tf
+306.339 702.988 Td
+(files,) Tj
+ET
+BT
+/F0 11 Tf
+330.781 702.988 Td
+(classify) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+367.136 702.988 Td
+(NOVOS) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+409.002 702.988 Td
+(vs) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+421.531 702.988 Td
+(PARTILHADOS) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+504.955 702.988 Td
+(entries,) Tj
+ET
+BT
+/F0 11 Tf
+68.024 687.599 Td
+(record) Tj
+ET
+BT
+/F0 11 Tf
+98.868 687.599 Td
+(optional) Tj
+ET
+BT
+/F0 11 Tf
+137.676 687.599 Td
+(relative) Tj
+ET
+BT
+/F0 11 Tf
+173.415 687.599 Td
+($HOME) Tj
+ET
+BT
+/F0 11 Tf
+214.049 687.599 Td
+(configuration) Tj
+ET
+BT
+/F0 11 Tf
+276.067 687.599 Td
+(patterns,) Tj
+ET
+BT
+/F0 11 Tf
+316.393 687.599 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+335.027 687.599 Td
+(write) Tj
+ET
+BT
+/F0 11 Tf
+360.382 687.599 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+376.574 687.599 Td
+(updated) Tj
+ET
+BT
+/F0 11 Tf
+414.150 687.599 Td
+(JSON) Tj
+ET
+BT
+/F0 11 Tf
+443.179 687.599 Td
+(manifest) Tj
+ET
+BT
+/F0 11 Tf
+483.813 687.599 Td
+(atomically.) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 656.821 Td
+(remove) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+105.589 656.821 Td
+(package) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 641.432 Td
+(Analyze) Tj
+ET
+BT
+/F0 11 Tf
+107.426 641.432 Td
+(reverse) Tj
+ET
+BT
+/F0 11 Tf
+141.933 641.432 Td
+(dependencies) Tj
+ET
+BT
+/F0 11 Tf
+203.940 641.432 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+222.574 641.432 Td
+(cascade) Tj
+ET
+BT
+/F0 11 Tf
+259.523 641.432 Td
+(removal) Tj
+ET
+BT
+/F0 11 Tf
+298.320 641.432 Td
+(impact,) Tj
+ET
+BT
+/F0 11 Tf
+333.762 641.432 Td
+(plan) Tj
+ET
+BT
+/F0 11 Tf
+355.454 641.432 Td
+(safe) Tj
+ET
+BT
+/F0 11 Tf
+375.914 641.432 Td
+(removal) Tj
+ET
+BT
+/F0 11 Tf
+414.711 641.432 Td
+(preserving) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+463.892 641.432 Td
+(PARTILHADOS) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 626.043 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+86.658 626.043 Td
+($HOME) Tj
+ET
+BT
+/F0 11 Tf
+127.292 626.043 Td
+(paths,) Tj
+ET
+BT
+/F0 11 Tf
+156.013 626.043 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+174.647 626.043 Td
+(execute) Tj
+ET
+BT
+/F0 11 Tf
+210.991 626.043 Td
+(pkg-delete\(8\).) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 595.265 Td
+(set-auto) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+108.042 595.265 Td
+(package) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+147.444 595.265 Td
+([) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+151.107 595.265 Td
+(--auto) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+179.212 595.265 Td
+(]) Tj
+ET
+BT
+/F0 11 Tf
+68.024 579.876 Td
+(Change) Tj
+ET
+BT
+/F0 11 Tf
+104.379 579.876 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+120.571 579.876 Td
+(pkg\(8\)) Tj
+ET
+BT
+/F0 11 Tf
+152.647 579.876 Td
+(automatic) Tj
+ET
+BT
+/F0 11 Tf
+198.781 579.876 Td
+(flag) Tj
+ET
+BT
+/F0 11 Tf
+218.636 579.876 Td
+(for) Tj
+ET
+BT
+/F0 11 Tf
+234.212 579.876 Td
+(an) Tj
+ET
+BT
+/F0 11 Tf
+247.346 579.876 Td
+(installed) Tj
+ET
+BT
+/F0 11 Tf
+287.375 579.876 Td
+(package.) Tj
+ET
+BT
+/F0 11 Tf
+331.661 579.876 Td
+(By) Tj
+ET
+BT
+/F0 11 Tf
+347.248 579.876 Td
+(default) Tj
+ET
+BT
+/F0 11 Tf
+380.545 579.876 Td
+(sets) Tj
+ET
+BT
+/F0 11 Tf
+399.795 579.876 Td
+(manual) Tj
+ET
+BT
+/F0 11 Tf
+434.929 579.876 Td
+(mode) Tj
+ET
+BT
+/F0 11 Tf
+462.121 579.876 Td
+(\(`pkg) Tj
+ET
+BT
+/F0 11 Tf
+488.697 579.876 Td
+(set) Tj
+ET
+BT
+/F0 11 Tf
+503.668 579.876 Td
+(-y) Tj
+ET
+BT
+/F0 11 Tf
+515.581 579.876 Td
+(-A) Tj
+ET
+BT
+/F0 11 Tf
+529.936 579.876 Td
+(0'\),) Tj
+ET
+BT
+/F0 11 Tf
+68.024 564.487 Td
+(protecting) Tj
+ET
+BT
+/F0 11 Tf
+115.379 564.487 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+131.571 564.487 Td
+(package) Tj
+ET
+BT
+/F0 11 Tf
+170.357 564.487 Td
+(from) Tj
+ET
+BT
+/F0 11 Tf
+194.491 564.487 Td
+(pkg-autoremove\(8\).) Tj
+ET
+BT
+/F0 11 Tf
+287.661 564.487 Td
+(Pass) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+309.969 564.487 Td
+(--auto) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+340.824 564.487 Td
+(to) Tj
+ET
+BT
+/F0 11 Tf
+352.132 564.487 Td
+(mark) Tj
+ET
+BT
+/F0 11 Tf
+377.487 564.487 Td
+(it) Tj
+ET
+BT
+/F0 11 Tf
+386.353 564.487 Td
+(as) Tj
+ET
+BT
+/F0 11 Tf
+398.266 564.487 Td
+(an) Tj
+ET
+BT
+/F0 11 Tf
+411.400 564.487 Td
+(automatic) Tj
+ET
+BT
+/F0 11 Tf
+457.534 564.487 Td
+(dependency) Tj
+ET
+BT
+/F0 11 Tf
+512.820 564.487 Td
+(\(`pkg) Tj
+ET
+BT
+/F0 11 Tf
+68.024 549.098 Td
+(set) Tj
+ET
+BT
+/F0 11 Tf
+82.995 549.098 Td
+(-y) Tj
+ET
+BT
+/F0 11 Tf
+94.908 549.098 Td
+(-A) Tj
+ET
+BT
+/F0 11 Tf
+109.263 549.098 Td
+(1'\).) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 518.320 Td
+(info) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+89.111 518.320 Td
+(package) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 502.931 Td
+(Display) Tj
+ET
+BT
+/F0 11 Tf
+104.995 502.931 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+121.187 502.931 Td
+(recorded) Tj
+ET
+BT
+/F0 11 Tf
+162.415 502.931 Td
+(JSON) Tj
+ET
+BT
+/F0 11 Tf
+191.444 502.931 Td
+(manifest) Tj
+ET
+BT
+/F0 11 Tf
+232.078 502.931 Td
+(for) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+247.654 502.931 Td
+(package) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+287.056 502.931 Td
+(\(showing) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+330.748 502.931 Td
+(NOVOS) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+369.864 502.931 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+375.364 502.931 Td
+(PARTILHADOS) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+458.788 502.931 Td
+(with) Tj
+ET
+BT
+/F0 11 Tf
+68.024 487.542 Td
+(`referenced_by',) Tj
+ET
+BT
+/F0 11 Tf
+143.759 487.542 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+162.393 487.542 Td
+(protected) Tj
+ET
+BT
+/F0 11 Tf
+206.074 487.542 Td
+($HOME) Tj
+ET
+BT
+/F0 11 Tf
+246.708 487.542 Td
+(entries\).) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 456.764 Td
+(GRAPHICAL) Tj
+ET
+BT
+/F1 11 Tf
+137.995 456.764 Td
+(INTERFACE) Tj
+ET
+BT
+/F1 11 Tf
+68.035 441.375 Td
+(Top) Tj
+ET
+BT
+/F1 11 Tf
+89.738 441.375 Td
+(Bar) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 425.986 Td
+(Provides) Tj
+ET
+BT
+/F0 11 Tf
+109.274 425.986 Td
+(unified) Tj
+ET
+BT
+/F0 11 Tf
+143.187 425.986 Td
+(live) Tj
+ET
+BT
+/F0 11 Tf
+162.437 425.986 Td
+(search) Tj
+ET
+BT
+/F0 11 Tf
+193.281 425.986 Td
+(across) Tj
+ET
+BT
+/F0 11 Tf
+223.520 425.986 Td
+(package) Tj
+ET
+BT
+/F0 11 Tf
+262.306 425.986 Td
+(names,) Tj
+ET
+BT
+/F0 11 Tf
+295.911 425.986 Td
+(descriptions,) Tj
+ET
+BT
+/F0 11 Tf
+354.574 425.986 Td
+(Ports) Tj
+ET
+BT
+/F0 11 Tf
+379.940 425.986 Td
+(origins,) Tj
+ET
+BT
+/F0 11 Tf
+415.998 425.986 Td
+(installed) Tj
+ET
+BT
+/F0 11 Tf
+456.027 425.986 Td
+(binaries/files,) Tj
+ET
+BT
+/F0 11 Tf
+518.353 425.986 Td
+(direct) Tj
+ET
+BT
+/F0 11 Tf
+68.024 410.597 Td
+(dependencies,) Tj
+ET
+BT
+/F0 11 Tf
+132.781 410.597 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+151.415 410.597 Td
+(optional) Tj
+ET
+BT
+/F0 11 Tf
+190.223 410.597 Td
+(pkg-provides\(8\)) Tj
+ET
+BT
+/F0 11 Tf
+263.846 410.597 Td
+(catalog) Tj
+ET
+BT
+/F0 11 Tf
+298.364 410.597 Td
+(results,) Tj
+ET
+BT
+/F0 11 Tf
+332.585 410.597 Td
+(alongside) Tj
+ET
+BT
+/F0 11 Tf
+377.498 410.597 Td
+(the) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+393.690 410.597 Td
+(Dry-run) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+435.545 410.597 Td
+(toggle,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+468.545 410.597 Td
+(Refresh) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+505.197 410.597 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+510.697 410.597 Td
+(Update) Tj
+ET
+BT
+/F1 11 Tf
+68.024 395.208 Td
+(All) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+84.832 395.208 Td
+(\(`pkg) Tj
+ET
+BT
+/F0 11 Tf
+111.408 395.208 Td
+(update'\),) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+153.560 395.208 Td
+(Upgrade) Tj
+ET
+BT
+/F1 11 Tf
+197.252 395.208 Td
+(All) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+214.060 395.208 Td
+(\(`pkg) Tj
+ET
+BT
+/F0 11 Tf
+240.636 395.208 Td
+(upgrade) Tj
+ET
+BT
+/F0 11 Tf
+278.817 395.208 Td
+(-y'\),) Tj
+ET
+BT
+/F0 11 Tf
+300.806 395.208 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+319.440 395.208 Td
+(instant) Tj
+ET
+BT
+/F0 11 Tf
+351.527 395.208 Td
+(theme) Tj
+ET
+BT
+/F0 11 Tf
+381.161 395.208 Td
+(switcher.) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.035 364.430 Td
+(Left) Tj
+ET
+BT
+/F1 11 Tf
+90.332 364.430 Td
+(Sidebar) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 349.041 Td
+(Organized) Tj
+ET
+BT
+/F0 11 Tf
+116.589 349.041 Td
+(into) Tj
+ET
+BT
+/F0 11 Tf
+136.455 349.041 Td
+(three) Tj
+ET
+BT
+/F0 11 Tf
+161.194 349.041 Td
+(blocks:) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 333.652 Td
+(+) Tj
+ET
+BT
+/F1 11 Tf
+68.409 333.652 Td
+(o) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+85.294 333.652 Td
+(Views:) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+119.207 333.652 Td
+(Installed) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+162.910 333.652 Td
+(\(sorted) Tj
+ET
+BT
+/F0 11 Tf
+196.207 333.652 Td
+(newest) Tj
+ET
+BT
+/F0 11 Tf
+229.504 333.652 Td
+(first\),) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+256.388 333.652 Td
+(Available) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+301.004 333.652 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+306.504 333.652 Td
+(Updates) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+345.004 333.652 Td
+(,) Tj
+ET
+BT
+/F0 11 Tf
+350.504 333.652 Td
+(and) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+369.138 333.652 Td
+(Orphans) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+413.457 333.652 Td
+(\(with) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+439.428 333.652 Td
+(Remove) Tj
+ET
+BT
+/F1 11 Tf
+480.051 333.652 Td
+(All) Tj
+ET
+BT
+/F1 11 Tf
+496.859 333.652 Td
+(Orphans) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+538.428 333.652 Td
+(\).) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 318.263 Td
+(+) Tj
+ET
+BT
+/F1 11 Tf
+68.409 318.263 Td
+(o) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+85.294 318.263 Td
+(Contextual) Tj
+ET
+BT
+/F0 11 Tf
+136.323 318.263 Td
+(package) Tj
+ET
+BT
+/F0 11 Tf
+175.109 318.263 Td
+(actions:) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+212.080 318.263 Td
+(Install) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+242.033 318.263 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+247.533 318.263 Td
+(Remove) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+285.406 318.263 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+290.906 318.263 Td
+(Reinstall) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+332.464 318.263 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+337.964 318.263 Td
+(Mark) Tj
+ET
+BT
+/F1 11 Tf
+367.598 318.263 Td
+(Manual) Tj
+ET
+BT
+/F1 11 Tf
+407.022 318.263 Td
+(/) Tj
+ET
+BT
+/F1 11 Tf
+412.830 318.263 Td
+(Mark) Tj
+ET
+BT
+/F1 11 Tf
+442.464 318.263 Td
+(Auto) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+465.685 318.263 Td
+(,) Tj
+ET
+BT
+/F0 11 Tf
+471.185 318.263 Td
+(and) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+489.819 318.263 Td
+(Manifest) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+531.366 318.263 Td
+(.) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 302.874 Td
+(+) Tj
+ET
+BT
+/F1 11 Tf
+68.409 302.874 Td
+(o) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+85.294 302.874 Td
+(Application) Tj
+ET
+BT
+/F0 11 Tf
+139.986 302.874 Td
+(controls:) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+181.236 302.874 Td
+(Preferences) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+238.953 302.874 Td
+(and) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+257.587 302.874 Td
+(Quit) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+278.982 302.874 Td
+(.) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.035 272.096 Td
+(Package) Tj
+ET
+BT
+/F1 11 Tf
+109.890 272.096 Td
+(Details) Tj
+ET
+BT
+/F1 11 Tf
+145.024 272.096 Td
+(&) Tj
+ET
+BT
+/F1 11 Tf
+156.937 272.096 Td
+(Local) Tj
+ET
+BT
+/F1 11 Tf
+185.966 272.096 Td
+(Manual) Tj
+ET
+BT
+/F1 11 Tf
+225.390 272.096 Td
+(Viewer) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 256.707 Td
+(Double-clicking) Tj
+ET
+BT
+/F0 11 Tf
+142.263 256.707 Td
+(any) Tj
+ET
+BT
+/F0 11 Tf
+160.897 256.707 Td
+(package) Tj
+ET
+BT
+/F0 11 Tf
+199.683 256.707 Td
+(opens) Tj
+ET
+BT
+/F0 11 Tf
+228.096 256.707 Td
+(its) Tj
+ET
+BT
+/F0 11 Tf
+241.241 256.707 Td
+(Details) Tj
+ET
+BT
+/F0 11 Tf
+275.154 256.707 Td
+(dialog) Tj
+ET
+BT
+/F0 11 Tf
+305.404 256.707 Td
+(with) Tj
+ET
+BT
+/F0 11 Tf
+327.712 256.707 Td
+(metadata,) Tj
+ET
+BT
+/F0 11 Tf
+372.922 256.707 Td
+(clickable) Tj
+ET
+BT
+/F0 11 Tf
+415.382 256.707 Td
+(dependencies,) Tj
+ET
+BT
+/F0 11 Tf
+480.139 256.707 Td
+(reverse) Tj
+ET
+BT
+/F0 11 Tf
+68.024 241.318 Td
+(dependencies,) Tj
+ET
+BT
+/F0 11 Tf
+132.781 241.318 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+151.415 241.318 Td
+(manifest) Tj
+ET
+BT
+/F0 11 Tf
+192.049 241.318 Td
+(breakdown.) Tj
+ET
+BT
+/F0 11 Tf
+249.172 241.318 Td
+(For) Tj
+ET
+BT
+/F0 11 Tf
+267.201 241.318 Td
+(installed) Tj
+ET
+BT
+/F0 11 Tf
+307.230 241.318 Td
+(packages,) Tj
+ET
+BT
+/F0 11 Tf
+353.045 241.318 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+369.237 241.318 Td
+(footer) Tj
+ET
+BT
+/F0 11 Tf
+398.255 241.318 Td
+(provides) Tj
+ET
+BT
+/F0 11 Tf
+438.889 241.318 Td
+(two) Tj
+ET
+BT
+/F0 11 Tf
+458.139 241.318 Td
+(rows) Tj
+ET
+BT
+/F0 11 Tf
+482.273 241.318 Td
+(of) Tj
+ET
+BT
+/F0 11 Tf
+494.186 241.318 Td
+(actions:) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 225.929 Td
+(Mark) Tj
+ET
+BT
+/F1 11 Tf
+97.658 225.929 Td
+(Manual) Tj
+ET
+BT
+/F1 11 Tf
+137.082 225.929 Td
+(/) Tj
+ET
+BT
+/F1 11 Tf
+142.890 225.929 Td
+(Mark) Tj
+ET
+BT
+/F1 11 Tf
+172.524 225.929 Td
+(Auto) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+198.495 225.929 Td
+(and) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+217.129 225.929 Td
+(Manual) Tj
+ET
+BT
+/F1 11 Tf
+256.553 225.929 Td
+(\(man\)) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+287.408 225.929 Td
+(on) Tj
+ET
+BT
+/F0 11 Tf
+301.158 225.929 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+317.350 225.929 Td
+(top) Tj
+ET
+BT
+/F0 11 Tf
+334.158 225.929 Td
+(row;) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+357.071 225.929 Td
+(Cancel) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+389.455 225.929 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+394.955 225.929 Td
+(Reinstall) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+436.513 225.929 Td
+(,) Tj
+ET
+BT
+/F0 11 Tf
+442.013 225.929 Td
+(and) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+460.647 225.929 Td
+(Remove) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+501.270 225.929 Td
+(on) Tj
+ET
+BT
+/F0 11 Tf
+515.020 225.929 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+531.212 225.929 Td
+(bottom) Tj
+ET
+BT
+/F0 11 Tf
+68.024 210.540 Td
+(row.) Tj
+ET
+BT
+/F0 11 Tf
+93.379 210.540 Td
+(The) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+113.234 210.540 Td
+(Manual) Tj
+ET
+BT
+/F1 11 Tf
+152.658 210.540 Td
+(\(man\)) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+183.513 210.540 Td
+(button) Tj
+ET
+BT
+/F0 11 Tf
+214.379 210.540 Td
+(is) Tj
+ET
+BT
+/F0 11 Tf
+224.466 210.540 Td
+(available) Tj
+ET
+BT
+/F0 11 Tf
+266.926 210.540 Td
+(exclusively) Tj
+ET
+BT
+/F0 11 Tf
+319.781 210.540 Td
+(for) Tj
+ET
+BT
+/F0 11 Tf
+335.357 210.540 Td
+(installed) Tj
+ET
+BT
+/F0 11 Tf
+375.386 210.540 Td
+(packages) Tj
+ET
+BT
+/F0 11 Tf
+418.451 210.540 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+437.085 210.540 Td
+(opens) Tj
+ET
+BT
+/F0 11 Tf
+465.498 210.540 Td
+(an) Tj
+ET
+BT
+/F0 11 Tf
+478.632 210.540 Td
+(offline) Tj
+ET
+BT
+/F0 11 Tf
+68.024 195.151 Td
+(FreeBSD) Tj
+ET
+BT
+/F0 11 Tf
+111.716 195.151 Td
+(man\(1\)) Tj
+ET
+BT
+/F0 11 Tf
+146.234 195.151 Td
+(reader) Tj
+ET
+BT
+/F0 11 Tf
+176.462 195.151 Td
+(showing) Tj
+ET
+BT
+/F0 11 Tf
+216.491 195.151 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+232.683 195.151 Td
+(package's) Tj
+ET
+BT
+/F0 11 Tf
+279.411 195.151 Td
+(own) Tj
+ET
+BT
+/F0 11 Tf
+301.103 195.151 Td
+(manual) Tj
+ET
+BT
+/F0 11 Tf
+336.237 195.151 Td
+(pages) Tj
+ET
+BT
+/F0 11 Tf
+364.034 195.151 Td
+(as) Tj
+ET
+BT
+/F0 11 Tf
+375.947 195.151 Td
+(well) Tj
+ET
+BT
+/F0 11 Tf
+397.639 195.151 Td
+(as) Tj
+ET
+BT
+/F0 11 Tf
+409.552 195.151 Td
+(local) Tj
+ET
+BT
+/F0 11 Tf
+433.686 195.151 Td
+(system) Tj
+ET
+BT
+/F0 11 Tf
+466.994 195.151 Td
+(commands) Tj
+ET
+BT
+/F0 11 Tf
+517.407 195.151 Td
+(\(such) Tj
+ET
+BT
+/F0 11 Tf
+68.024 179.762 Td
+(as) Tj
+ET
+BT
+/F0 11 Tf
+79.937 179.762 Td
+(uname\(1\),) Tj
+ET
+BT
+/F0 11 Tf
+127.589 179.762 Td
+(nc\(1\),) Tj
+ET
+BT
+/F0 11 Tf
+156.299 179.762 Td
+(pkg\(8\),) Tj
+ET
+BT
+/F0 11 Tf
+191.125 179.762 Td
+(or) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+203.038 179.762 Td
+(pkgui) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+229.944 179.762 Td
+(\).) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.035 148.984 Td
+(Manifest) Tj
+ET
+BT
+/F1 11 Tf
+112.332 148.984 Td
+(&) Tj
+ET
+BT
+/F1 11 Tf
+124.245 148.984 Td
+(Preferences) Tj
+ET
+BT
+/F1 11 Tf
+181.962 148.984 Td
+(Dialogs) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 133.595 Td
+(The) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+87.879 133.595 Td
+(Manifest) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+132.176 133.595 Td
+(dialog) Tj
+ET
+BT
+/F0 11 Tf
+162.426 133.595 Td
+(lists) Tj
+ET
+BT
+/F0 11 Tf
+182.908 133.595 Td
+(recorded) Tj
+ET
+BT
+/F0 11 Tf
+224.136 133.595 Td
+(manifests) Tj
+ET
+BT
+/F0 11 Tf
+269.049 133.595 Td
+(newest-first,) Tj
+ET
+BT
+/F0 11 Tf
+326.480 133.595 Td
+(lets) Tj
+ET
+BT
+/F0 11 Tf
+344.509 133.595 Td
+(you) Tj
+ET
+BT
+/F0 11 Tf
+363.759 133.595 Td
+(filter) Tj
+ET
+BT
+/F0 11 Tf
+387.893 133.595 Td
+(by) Tj
+ET
+BT
+/F0 11 Tf
+401.643 133.595 Td
+(package/path) Tj
+ET
+BT
+/F0 11 Tf
+462.429 133.595 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+481.063 133.595 Td
+(category) Tj
+ET
+BT
+/F0 11 Tf
+521.686 133.595 Td
+(\() Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+525.349 133.595 Td
+(All) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+539.407 133.595 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 118.206 Td
+(NOVOS) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+107.140 118.206 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+112.640 118.206 Td
+(PARTILHADOS) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+193.314 118.206 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+198.814 118.206 Td
+($HOME) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+239.151 118.206 Td
+(\),) Tj
+ET
+BT
+/F0 11 Tf
+248.314 118.206 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+266.948 118.206 Td
+(register) Tj
+ET
+BT
+/F0 11 Tf
+302.687 118.206 Td
+(already-installed) Tj
+ET
+BT
+/F0 11 Tf
+378.752 118.206 Td
+(packages) Tj
+ET
+BT
+/F0 11 Tf
+421.817 118.206 Td
+(on) Tj
+ET
+BT
+/F0 11 Tf
+435.567 118.206 Td
+(demand.) Tj
+ET
+BT
+/F0 11 Tf
+478.643 118.206 Td
+(The) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+498.498 118.206 Td
+(Preferences) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 102.817 Td
+(dialog) Tj
+ET
+BT
+/F0 11 Tf
+98.274 102.817 Td
+(configures) Tj
+ET
+BT
+/F0 11 Tf
+147.455 102.817 Td
+(appearance) Tj
+ET
+BT
+/F0 11 Tf
+199.672 102.817 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+218.306 102.817 Td
+(interface) Tj
+ET
+BT
+/F0 11 Tf
+259.534 102.817 Td
+(language) Tj
+ET
+BT
+/F0 11 Tf
+301.994 102.817 Td
+(via) Tj
+ET
+BT
+/F0 11 Tf
+318.186 102.817 Td
+(a) Tj
+ET
+BT
+/F0 11 Tf
+325.820 102.817 Td
+(dynamic) Tj
+ET
+BT
+/F0 11 Tf
+366.454 102.817 Td
+(selector) Tj
+ET
+BT
+/F0 11 Tf
+403.414 102.817 Td
+(reading) Tj
+ET
+BT
+/F0 11 Tf
+439.153 102.817 Td
+(GNU) Tj
+ET
+BT
+/F0 11 Tf
+465.729 102.817 Td
+(gettext) Tj
+ET
+BT
+/F0 11 Tf
+498.421 102.817 Td
+(catalogs) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 739.233 Td
+(PKGUI\(1\)) Tj
+ET
+BT
+/F0 11 Tf
+223.652 739.233 Td
+(FreeBSD) Tj
+ET
+BT
+/F0 11 Tf
+267.344 739.233 Td
+(General) Tj
+ET
+BT
+/F0 11 Tf
+304.909 739.233 Td
+(Commands) Tj
+ET
+BT
+/F0 11 Tf
+357.775 739.233 Td
+(Manual) Tj
+ET
+BT
+/F0 11 Tf
+497.827 739.233 Td
+(PKGUI\(1\)) Tj
+ET
+BT
+/F0 11 Tf
+68.024 36.245 Td
+(FreeBSD) Tj
+ET
+BT
+/F0 11 Tf
+263.670 36.245 Td
+(November) Tj
+ET
+BT
+/F0 11 Tf
+312.851 36.245 Td
+(27,) Tj
+ET
+BT
+/F0 11 Tf
+329.351 36.245 Td
+(2026) Tj
+ET
+BT
+/F0 11 Tf
+497.827 36.245 Td
+(PKGUI\(1\)) Tj
+ET
+endstream
+endobj
+12 0 obj
+17506
+endobj
+13 0 obj
+<<
+/ProcSet [/PDF /Text]
+/Font <<
+/F0 3 0 R
+/F1 4 0 R
+/F2 5 0 R
+/F3 6 0 R
+>>
+>>
+endobj
+14 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/Resources 13 0 R
+/Contents 11 0 R
+>>
+endobj
+15 0 obj
+<<
+/Length 16 0 R
+>>
+stream
+BT
+/F0 11 Tf
+68.024 702.988 Td
+(directly) Tj
+ET
+BT
+/F0 11 Tf
+104.379 702.988 Td
+(from) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+128.513 702.988 Td
+(po/*.po) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+164.571 702.988 Td
+(\(including) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+212.542 702.988 Td
+(en) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+223.542 702.988 Td
+(_) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+229.042 702.988 Td
+(US) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+243.100 702.988 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+248.600 702.988 Td
+(pt) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+258.379 702.988 Td
+(_) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+263.879 702.988 Td
+(PT) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+277.937 702.988 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+283.437 702.988 Td
+(de) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+294.437 702.988 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+299.937 702.988 Td
+(es) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+309.100 702.988 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+314.600 702.988 Td
+(fr) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+323.147 702.988 Td
+(,) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+328.647 702.988 Td
+(it) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+335.368 702.988 Td
+(,) Tj
+ET
+BT
+/F0 11 Tf
+340.868 702.988 Td
+(and) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+359.502 702.988 Td
+(pl) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+368.676 702.988 Td
+(\).) Tj
+ET
+BT
+/F0 11 Tf
+380.589 702.988 Td
+(Pressing) Tj
+ET
+BT
+/F0 11 Tf
+420.618 702.988 Td
+(<Esc>) Tj
+ET
+BT
+/F0 11 Tf
+451.660 702.988 Td
+(closes) Tj
+ET
+BT
+/F0 11 Tf
+481.294 702.988 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+497.486 702.988 Td
+(topmost) Tj
+ET
+BT
+/F0 11 Tf
+68.024 687.599 Td
+(open) Tj
+ET
+BT
+/F0 11 Tf
+92.158 687.599 Td
+(modal) Tj
+ET
+BT
+/F0 11 Tf
+122.408 687.599 Td
+(dialog.) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 656.821 Td
+(MANIFEST) Tj
+ET
+BT
+/F1 11 Tf
+128.832 656.821 Td
+(TRACKING) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 641.432 Td
+(Every) Tj
+ET
+BT
+/F0 11 Tf
+97.042 641.432 Td
+(resource) Tj
+ET
+BT
+/F0 11 Tf
+137.049 641.432 Td
+(path) Tj
+ET
+BT
+/F0 11 Tf
+158.741 641.432 Td
+(installed) Tj
+ET
+BT
+/F0 11 Tf
+198.770 641.432 Td
+(by) Tj
+ET
+BT
+/F0 11 Tf
+212.520 641.432 Td
+(a) Tj
+ET
+BT
+/F0 11 Tf
+220.154 641.432 Td
+(package) Tj
+ET
+BT
+/F0 11 Tf
+258.940 641.432 Td
+(is) Tj
+ET
+BT
+/F0 11 Tf
+269.027 641.432 Td
+(stored) Tj
+ET
+BT
+/F0 11 Tf
+298.661 641.432 Td
+(as) Tj
+ET
+BT
+/F0 11 Tf
+310.574 641.432 Td
+(a) Tj
+ET
+BT
+/F0 11 Tf
+318.208 641.432 Td
+(canonical) Tj
+ET
+BT
+/F0 11 Tf
+363.110 641.432 Td
+(path:) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 626.043 Td
+(NOVOS) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 610.654 Td
+(Paths) Tj
+ET
+BT
+/F0 11 Tf
+94.611 610.654 Td
+(exclusively) Tj
+ET
+BT
+/F0 11 Tf
+147.466 610.654 Td
+(owned) Tj
+ET
+BT
+/F0 11 Tf
+179.542 610.654 Td
+(by) Tj
+ET
+BT
+/F0 11 Tf
+193.292 610.654 Td
+(a) Tj
+ET
+BT
+/F0 11 Tf
+200.926 610.654 Td
+(single) Tj
+ET
+BT
+/F0 11 Tf
+229.955 610.654 Td
+(package) Tj
+ET
+BT
+/F0 11 Tf
+268.741 610.654 Td
+(\(`referenced_by.len\(\)) Tj
+ET
+BT
+/F0 11 Tf
+365.244 610.654 Td
+(==) Tj
+ET
+BT
+/F0 11 Tf
+380.402 610.654 Td
+(1'\).) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 595.265 Td
+(PARTILHADOS) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 579.876 Td
+(Paths) Tj
+ET
+BT
+/F0 11 Tf
+94.611 579.876 Td
+(referenced) Tj
+ET
+BT
+/F0 11 Tf
+143.770 579.876 Td
+(by) Tj
+ET
+BT
+/F0 11 Tf
+157.520 579.876 Td
+(multiple) Tj
+ET
+BT
+/F0 11 Tf
+196.944 579.876 Td
+(installed) Tj
+ET
+BT
+/F0 11 Tf
+236.973 579.876 Td
+(packages;) Tj
+ET
+BT
+/F0 11 Tf
+283.096 579.876 Td
+(automatically) Tj
+ET
+BT
+/F0 11 Tf
+345.730 579.876 Td
+(promoted) Tj
+ET
+BT
+/F0 11 Tf
+390.643 579.876 Td
+(on) Tj
+ET
+BT
+/F0 11 Tf
+404.393 579.876 Td
+(collision) Tj
+ET
+BT
+/F0 11 Tf
+445.038 579.876 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+463.672 579.876 Td
+(preserved) Tj
+ET
+BT
+/F0 11 Tf
+509.179 579.876 Td
+(until) Tj
+ET
+BT
+/F0 11 Tf
+532.103 579.876 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+68.024 564.487 Td
+(last) Tj
+ET
+BT
+/F0 11 Tf
+86.053 564.487 Td
+(owner) Tj
+ET
+BT
+/F0 11 Tf
+116.292 564.487 Td
+(is) Tj
+ET
+BT
+/F0 11 Tf
+126.379 564.487 Td
+(removed.) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 549.098 Td
+($HOME) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 533.709 Td
+(User) Tj
+ET
+BT
+/F0 11 Tf
+91.542 533.709 Td
+(configuration) Tj
+ET
+BT
+/F0 11 Tf
+153.560 533.709 Td
+(paths) Tj
+ET
+BT
+/F0 11 Tf
+179.531 533.709 Td
+(under) Tj
+ET
+BT
+/F0 11 Tf
+207.328 533.709 Td
+($HOME) Tj
+ET
+BT
+/F0 11 Tf
+247.962 533.709 Td
+(are) Tj
+ET
+BT
+/F0 11 Tf
+264.143 533.709 Td
+(never) Tj
+ET
+BT
+/F0 11 Tf
+291.324 533.709 Td
+(deleted) Tj
+ET
+BT
+/F0 11 Tf
+325.842 533.709 Td
+(automatically) Tj
+ET
+BT
+/F0 11 Tf
+388.476 533.709 Td
+(during) Tj
+ET
+BT
+/F0 11 Tf
+419.947 533.709 Td
+(removal.) Tj
+ET
+BT
+/F0 11 Tf
+68.024 502.931 Td
+(Critical) Tj
+ET
+BT
+/F0 11 Tf
+103.774 502.931 Td
+(FreeBSD) Tj
+ET
+BT
+/F0 11 Tf
+147.466 502.931 Td
+(packages) Tj
+ET
+BT
+/F0 11 Tf
+190.531 502.931 Td
+(\(`pkg,) Tj
+ET
+BT
+/F0 11 Tf
+219.857 502.931 Td
+(AppStream,) Tj
+ET
+BT
+/F0 11 Tf
+275.462 502.931 Td
+(xorg,) Tj
+ET
+BT
+/F0 11 Tf
+301.125 502.931 Td
+(xfce4'\)) Tj
+ET
+BT
+/F0 11 Tf
+335.632 502.931 Td
+(are) Tj
+ET
+BT
+/F0 11 Tf
+351.813 502.931 Td
+(protected) Tj
+ET
+BT
+/F0 11 Tf
+395.494 502.931 Td
+(against) Tj
+ET
+BT
+/F0 11 Tf
+429.407 502.931 Td
+(accidental) Tj
+ET
+BT
+/F0 11 Tf
+476.751 502.931 Td
+(removal,) Tj
+ET
+BT
+/F0 11 Tf
+518.298 502.931 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+68.024 487.542 Td
+(cascade) Tj
+ET
+BT
+/F0 11 Tf
+104.973 487.542 Td
+(removals) Tj
+ET
+BT
+/F0 11 Tf
+148.049 487.542 Td
+(affecting) Tj
+ET
+BT
+/F0 11 Tf
+189.893 487.542 Td
+(sensitive) Tj
+ET
+BT
+/F0 11 Tf
+231.143 487.542 Td
+(desktop) Tj
+ET
+BT
+/F0 11 Tf
+268.114 487.542 Td
+(or) Tj
+ET
+BT
+/F0 11 Tf
+280.027 487.542 Td
+(driver) Tj
+ET
+BT
+/F0 11 Tf
+309.045 487.542 Td
+(packages) Tj
+ET
+BT
+/F0 11 Tf
+352.110 487.542 Td
+(\(`nvidia*,) Tj
+ET
+BT
+/F0 11 Tf
+397.936 487.542 Td
+(xfce*,) Tj
+ET
+BT
+/F0 11 Tf
+427.867 487.542 Td
+(xorg*,) Tj
+ET
+BT
+/F0 11 Tf
+459.030 487.542 Td
+(drm-*,) Tj
+ET
+BT
+/F0 11 Tf
+491.414 487.542 Td
+(mesa-*,) Tj
+ET
+BT
+/F0 11 Tf
+68.024 472.153 Td
+(wayland'\)) Tj
+ET
+BT
+/F0 11 Tf
+115.368 472.153 Td
+(require) Tj
+ET
+BT
+/F0 11 Tf
+149.270 472.153 Td
+(explicit) Tj
+ET
+BT
+/F0 11 Tf
+185.020 472.153 Td
+(confirmation.) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 441.375 Td
+(ENVIRONMENT) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 425.986 Td
+(PKGUI_PKG_BIN) Tj
+ET
+BT
+/F0 11 Tf
+68.024 410.597 Td
+(Override) Tj
+ET
+BT
+/F0 11 Tf
+109.868 410.597 Td
+(path) Tj
+ET
+BT
+/F0 11 Tf
+131.560 410.597 Td
+(to) Tj
+ET
+BT
+/F0 11 Tf
+142.868 410.597 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+159.060 410.597 Td
+(pkg\(8\)) Tj
+ET
+BT
+/F0 11 Tf
+191.136 410.597 Td
+(binary.) Tj
+ET
+BT
+/F0 11 Tf
+68.024 379.819 Td
+(PKGUI_PKEXEC_BIN) Tj
+ET
+BT
+/F0 11 Tf
+68.024 364.430 Td
+(Override) Tj
+ET
+BT
+/F0 11 Tf
+109.868 364.430 Td
+(path) Tj
+ET
+BT
+/F0 11 Tf
+131.560 364.430 Td
+(to) Tj
+ET
+BT
+/F0 11 Tf
+142.868 364.430 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+159.060 364.430 Td
+(pkexec\(1\)) Tj
+ET
+BT
+/F0 11 Tf
+205.788 364.430 Td
+(graphical) Tj
+ET
+BT
+/F0 11 Tf
+249.469 364.430 Td
+(elevation) Tj
+ET
+BT
+/F0 11 Tf
+292.545 364.430 Td
+(helper.) Tj
+ET
+BT
+/F0 11 Tf
+68.024 333.652 Td
+(PKGUI_LOCALEDIR) Tj
+ET
+BT
+/F0 11 Tf
+68.024 318.263 Td
+(Custom) Tj
+ET
+BT
+/F0 11 Tf
+105.006 318.263 Td
+(directory) Tj
+ET
+BT
+/F0 11 Tf
+147.466 318.263 Td
+(containing) Tj
+ET
+BT
+/F0 11 Tf
+196.658 318.263 Td
+(compiled) Tj
+ET
+BT
+/F0 11 Tf
+240.350 318.263 Td
+(GNU) Tj
+ET
+BT
+/F0 11 Tf
+266.926 318.263 Td
+(gettext) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+299.618 318.263 Td
+(LC_MESSAGES/pkgui.mo) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+418.781 318.263 Td
+(catalogs.) Tj
+ET
+BT
+/F0 11 Tf
+68.024 287.485 Td
+(PKGUI_PODIR) Tj
+ET
+BT
+/F0 11 Tf
+68.024 272.096 Td
+(Custom) Tj
+ET
+BT
+/F0 11 Tf
+105.006 272.096 Td
+(directory) Tj
+ET
+BT
+/F0 11 Tf
+147.466 272.096 Td
+(containing) Tj
+ET
+BT
+/F0 11 Tf
+196.658 272.096 Td
+(runtime) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+233.629 272.096 Td
+(*.po) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+255.629 272.096 Td
+(catalogs) Tj
+ET
+BT
+/F0 11 Tf
+294.426 272.096 Td
+(loaded) Tj
+ET
+BT
+/F0 11 Tf
+326.502 272.096 Td
+(dynamically) Tj
+ET
+BT
+/F0 11 Tf
+383.636 272.096 Td
+(by) Tj
+ET
+BT
+/F0 11 Tf
+397.386 272.096 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+413.578 272.096 Td
+(language) Tj
+ET
+BT
+/F0 11 Tf
+456.038 272.096 Td
+(selector.) Tj
+ET
+BT
+/F0 11 Tf
+68.024 241.318 Td
+(PKGUI_DEBUG_KEYS) Tj
+ET
+BT
+/F0 11 Tf
+68.024 225.929 Td
+(When) Tj
+ET
+BT
+/F0 11 Tf
+97.042 225.929 Td
+(set) Tj
+ET
+BT
+/F0 11 Tf
+112.013 225.929 Td
+(to) Tj
+ET
+BT
+/F0 11 Tf
+123.321 225.929 Td
+(`1',) Tj
+ET
+BT
+/F0 11 Tf
+141.647 225.929 Td
+(logs) Tj
+ET
+BT
+/F0 11 Tf
+162.734 225.929 Td
+(keyboard) Tj
+ET
+BT
+/F0 11 Tf
+206.415 225.929 Td
+(events) Tj
+ET
+BT
+/F0 11 Tf
+237.270 225.929 Td
+(received) Tj
+ET
+BT
+/F0 11 Tf
+277.277 225.929 Td
+(by) Tj
+ET
+BT
+/F0 11 Tf
+291.027 225.929 Td
+(egui\(3\)) Tj
+ET
+BT
+/F0 11 Tf
+325.545 225.929 Td
+(to) Tj
+ET
+BT
+/F0 11 Tf
+336.853 225.929 Td
+(standard) Tj
+ET
+BT
+/F0 11 Tf
+376.871 225.929 Td
+(error) Tj
+ET
+BT
+/F0 11 Tf
+400.994 225.929 Td
+(for) Tj
+ET
+BT
+/F0 11 Tf
+416.570 225.929 Td
+(X11/Wayland) Tj
+ET
+BT
+/F0 11 Tf
+68.024 210.540 Td
+(troubleshooting.) Tj
+ET
+BT
+/F0 11 Tf
+68.024 179.762 Td
+(XDG_DATA_HOME,) Tj
+ET
+BT
+/F0 11 Tf
+171.281 179.762 Td
+(XDG_CONFIG_HOME) Tj
+ET
+BT
+/F0 11 Tf
+68.024 164.373 Td
+(Standard) Tj
+ET
+BT
+/F0 11 Tf
+109.879 164.373 Td
+(XDG) Tj
+ET
+BT
+/F0 11 Tf
+136.455 164.373 Td
+(base) Tj
+ET
+BT
+/F0 11 Tf
+158.752 164.373 Td
+(directories) Tj
+ET
+BT
+/F0 11 Tf
+207.933 164.373 Td
+(for) Tj
+ET
+BT
+/F0 11 Tf
+223.509 164.373 Td
+(manifest) Tj
+ET
+BT
+/F0 11 Tf
+264.143 164.373 Td
+(storage) Tj
+ET
+BT
+/F0 11 Tf
+298.661 164.373 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+317.295 164.373 Td
+(saved) Tj
+ET
+BT
+/F0 11 Tf
+345.092 164.373 Td
+(settings.) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 133.595 Td
+(FILES) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+68.024 118.206 Td
+(~/.local/share/pkgui/manifests/*.json) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 102.817 Td
+(Per-package) Tj
+ET
+BT
+/F0 11 Tf
+125.136 102.817 Td
+(manifest) Tj
+ET
+BT
+/F0 11 Tf
+165.770 102.817 Td
+(files) Tj
+ET
+BT
+/F0 11 Tf
+187.462 102.817 Td
+(when) Tj
+ET
+BT
+/F0 11 Tf
+214.038 102.817 Td
+(running) Tj
+ET
+BT
+/F0 11 Tf
+251.009 102.817 Td
+(as) Tj
+ET
+BT
+/F0 11 Tf
+262.922 102.817 Td
+(a) Tj
+ET
+BT
+/F0 11 Tf
+270.556 102.817 Td
+(regular) Tj
+ET
+BT
+/F0 11 Tf
+304.458 102.817 Td
+(user.) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 739.233 Td
+(PKGUI\(1\)) Tj
+ET
+BT
+/F0 11 Tf
+223.652 739.233 Td
+(FreeBSD) Tj
+ET
+BT
+/F0 11 Tf
+267.344 739.233 Td
+(General) Tj
+ET
+BT
+/F0 11 Tf
+304.909 739.233 Td
+(Commands) Tj
+ET
+BT
+/F0 11 Tf
+357.775 739.233 Td
+(Manual) Tj
+ET
+BT
+/F0 11 Tf
+497.827 739.233 Td
+(PKGUI\(1\)) Tj
+ET
+BT
+/F0 11 Tf
+68.024 36.245 Td
+(FreeBSD) Tj
+ET
+BT
+/F0 11 Tf
+263.670 36.245 Td
+(November) Tj
+ET
+BT
+/F0 11 Tf
+312.851 36.245 Td
+(27,) Tj
+ET
+BT
+/F0 11 Tf
+329.351 36.245 Td
+(2026) Tj
+ET
+BT
+/F0 11 Tf
+497.827 36.245 Td
+(PKGUI\(1\)) Tj
+ET
+endstream
+endobj
+16 0 obj
+10226
+endobj
+17 0 obj
+<<
+/ProcSet [/PDF /Text]
+/Font <<
+/F0 3 0 R
+/F1 4 0 R
+/F2 5 0 R
+/F3 6 0 R
+>>
+>>
+endobj
+18 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/Resources 17 0 R
+/Contents 15 0 R
+>>
+endobj
+19 0 obj
+<<
+/Length 20 0 R
+>>
+stream
+BT
+/F2 11 Tf
+68.024 702.988 Td
+(/var/db/pkgtrace/manifests/*.json) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 687.599 Td
+(System) Tj
+ET
+BT
+/F0 11 Tf
+103.169 687.599 Td
+(manifest) Tj
+ET
+BT
+/F0 11 Tf
+143.803 687.599 Td
+(directory) Tj
+ET
+BT
+/F0 11 Tf
+186.263 687.599 Td
+(when) Tj
+ET
+BT
+/F0 11 Tf
+212.839 687.599 Td
+(running) Tj
+ET
+BT
+/F0 11 Tf
+249.810 687.599 Td
+(as) Tj
+ET
+BT
+/F0 11 Tf
+261.723 687.599 Td
+(`root'.) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+68.024 656.821 Td
+(~/.config/pkgui/settings.conf) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 641.432 Td
+(Saved) Tj
+ET
+BT
+/F0 11 Tf
+97.658 641.432 Td
+(GUI) Tj
+ET
+BT
+/F0 11 Tf
+119.955 641.432 Td
+(theme) Tj
+ET
+BT
+/F0 11 Tf
+149.589 641.432 Td
+(and) Tj
+ET
+BT
+/F0 11 Tf
+168.223 641.432 Td
+(language) Tj
+ET
+BT
+/F0 11 Tf
+210.683 641.432 Td
+(preferences.) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+68.024 610.654 Td
+(/usr/local/share/pkgui/po/*.po) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 595.265 Td
+(Optional) Tj
+ET
+BT
+/F0 11 Tf
+109.274 595.265 Td
+(system) Tj
+ET
+BT
+/F0 11 Tf
+142.582 595.265 Td
+(directory) Tj
+ET
+BT
+/F0 11 Tf
+185.042 595.265 Td
+(for) Tj
+ET
+BT
+/F0 11 Tf
+200.618 595.265 Td
+(dynamic) Tj
+ET
+BT
+/F0 11 Tf
+241.252 595.265 Td
+(GNU) Tj
+ET
+BT
+/F0 11 Tf
+267.828 595.265 Td
+(gettext) Tj
+ET
+/F2 11 Tf
+BT
+/F2 11 Tf
+300.520 595.265 Td
+(.po) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+317.020 595.265 Td
+(catalogs.) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 564.487 Td
+(EXAMPLES) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 549.098 Td
+(Start) Tj
+ET
+BT
+/F0 11 Tf
+91.553 549.098 Td
+(the) Tj
+ET
+BT
+/F0 11 Tf
+107.745 549.098 Td
+(GUI) Tj
+ET
+BT
+/F0 11 Tf
+130.042 549.098 Td
+(in) Tj
+ET
+BT
+/F0 11 Tf
+141.350 549.098 Td
+(dry-run) Tj
+ET
+BT
+/F0 11 Tf
+177.089 549.098 Td
+(simulation) Tj
+ET
+BT
+/F0 11 Tf
+226.292 549.098 Td
+(mode:) Tj
+ET
+BT
+/F0 11 Tf
+70.774 518.320 Td
+(pkgui) Tj
+ET
+BT
+/F0 11 Tf
+98.582 518.320 Td
+(--dry-run) Tj
+ET
+BT
+/F0 11 Tf
+68.024 487.542 Td
+(Simulate) Tj
+ET
+BT
+/F0 11 Tf
+109.890 487.542 Td
+(installing) Tj
+ET
+BT
+/F0 11 Tf
+153.593 487.542 Td
+(`dosbox') Tj
+ET
+BT
+/F0 11 Tf
+195.448 487.542 Td
+(via) Tj
+ET
+BT
+/F0 11 Tf
+211.640 487.542 Td
+(doas\(1\):) Tj
+ET
+BT
+/F0 11 Tf
+70.774 456.764 Td
+(pkgui) Tj
+ET
+BT
+/F0 11 Tf
+98.582 456.764 Td
+(--dry-run) Tj
+ET
+BT
+/F0 11 Tf
+141.647 456.764 Td
+(--elevate) Tj
+ET
+BT
+/F0 11 Tf
+182.875 456.764 Td
+(doas) Tj
+ET
+BT
+/F0 11 Tf
+205.788 456.764 Td
+(install) Tj
+ET
+BT
+/F0 11 Tf
+235.433 456.764 Td
+(dosbox) Tj
+ET
+BT
+/F0 11 Tf
+68.024 425.986 Td
+(Protect) Tj
+ET
+BT
+/F0 11 Tf
+101.937 425.986 Td
+(an) Tj
+ET
+BT
+/F0 11 Tf
+115.071 425.986 Td
+(automatic) Tj
+ET
+BT
+/F0 11 Tf
+161.205 425.986 Td
+(dependency) Tj
+ET
+BT
+/F0 11 Tf
+216.491 425.986 Td
+(from) Tj
+ET
+BT
+/F0 11 Tf
+240.625 425.986 Td
+(pkg-autoremove\(8\):) Tj
+ET
+BT
+/F0 11 Tf
+70.774 395.208 Td
+(pkgui) Tj
+ET
+BT
+/F0 11 Tf
+98.582 395.208 Td
+(set-auto) Tj
+ET
+BT
+/F0 11 Tf
+136.158 395.208 Td
+(wireplumber) Tj
+ET
+BT
+/F0 11 Tf
+68.024 364.430 Td
+(Install) Tj
+ET
+BT
+/F0 11 Tf
+98.274 364.430 Td
+(this) Tj
+ET
+BT
+/F0 11 Tf
+116.919 364.430 Td
+(manual) Tj
+ET
+BT
+/F0 11 Tf
+152.053 364.430 Td
+(page) Tj
+ET
+BT
+/F0 11 Tf
+175.571 364.430 Td
+(on) Tj
+ET
+BT
+/F0 11 Tf
+189.321 364.430 Td
+(FreeBSD:) Tj
+ET
+BT
+/F0 11 Tf
+70.774 333.652 Td
+(doas) Tj
+ET
+BT
+/F0 11 Tf
+93.687 333.652 Td
+(install) Tj
+ET
+BT
+/F0 11 Tf
+123.332 333.652 Td
+(-m) Tj
+ET
+BT
+/F0 11 Tf
+138.303 333.652 Td
+(0644) Tj
+ET
+BT
+/F0 11 Tf
+163.053 333.652 Td
+(man/pkgui.1) Tj
+ET
+BT
+/F0 11 Tf
+221.111 333.652 Td
+(/usr/local/share/man/man1/pkgui.1) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 302.874 Td
+(SEE) Tj
+ET
+BT
+/F1 11 Tf
+91.564 302.874 Td
+(ALSO) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 287.485 Td
+(apropos\(1\),) Tj
+ET
+BT
+/F0 11 Tf
+121.176 287.485 Td
+(doas\(1\),) Tj
+ET
+BT
+/F0 11 Tf
+159.665 287.485 Td
+(man\(1\),) Tj
+ET
+BT
+/F0 11 Tf
+196.933 287.485 Td
+(pkexec\(1\),) Tj
+ET
+BT
+/F0 11 Tf
+246.411 287.485 Td
+(pkg\(8\),) Tj
+ET
+BT
+/F0 11 Tf
+281.237 287.485 Td
+(pkg-delete\(8\),) Tj
+ET
+BT
+/F0 11 Tf
+345.994 287.485 Td
+(pkg-info\(8\),) Tj
+ET
+BT
+/F0 11 Tf
+402.204 287.485 Td
+(pkg-install\(8\),) Tj
+ET
+BT
+/F0 11 Tf
+467.588 287.485 Td
+(pkg-query\(8\),) Tj
+ET
+BT
+/F0 11 Tf
+68.024 272.096 Td
+(pkg-set\(8\),) Tj
+ET
+BT
+/F0 11 Tf
+118.734 272.096 Td
+(sudo\(8\)) Tj
+ET
+/F1 11 Tf
+BT
+/F1 11 Tf
+68.024 241.318 Td
+(AUTHORS) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 225.929 Td
+(PkGUI) Tj
+ET
+BT
+/F0 11 Tf
+101.937 225.929 Td
+(Project) Tj
+ET
+BT
+/F0 11 Tf
+135.850 225.929 Td
+(for) Tj
+ET
+BT
+/F0 11 Tf
+151.426 225.929 Td
+(FreeBSD.) Tj
+ET
+/F0 11 Tf
+BT
+/F0 11 Tf
+68.024 739.233 Td
+(PKGUI\(1\)) Tj
+ET
+BT
+/F0 11 Tf
+223.652 739.233 Td
+(FreeBSD) Tj
+ET
+BT
+/F0 11 Tf
+267.344 739.233 Td
+(General) Tj
+ET
+BT
+/F0 11 Tf
+304.909 739.233 Td
+(Commands) Tj
+ET
+BT
+/F0 11 Tf
+357.775 739.233 Td
+(Manual) Tj
+ET
+BT
+/F0 11 Tf
+497.827 739.233 Td
+(PKGUI\(1\)) Tj
+ET
+BT
+/F0 11 Tf
+68.024 36.245 Td
+(FreeBSD) Tj
+ET
+BT
+/F0 11 Tf
+263.670 36.245 Td
+(November) Tj
+ET
+BT
+/F0 11 Tf
+312.851 36.245 Td
+(27,) Tj
+ET
+BT
+/F0 11 Tf
+329.351 36.245 Td
+(2026) Tj
+ET
+BT
+/F0 11 Tf
+497.827 36.245 Td
+(PKGUI\(1\)) Tj
+ET
+endstream
+endobj
+20 0 obj
+4825
+endobj
+21 0 obj
+<<
+/ProcSet [/PDF /Text]
+/Font <<
+/F0 3 0 R
+/F1 4 0 R
+/F2 5 0 R
+/F3 6 0 R
+>>
+>>
+endobj
+22 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/Resources 21 0 R
+/Contents 19 0 R
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/MediaBox [0 0 612 790]
+/Count 4
+/Kids [ 10 0 R 14 0 R 18 0 R 22 0 R]
+>>
+endobj
+23 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000009 00000 n 
+0000046296 00000 n 
+0000000030 00000 n 
+0000000112 00000 n 
+0000000193 00000 n 
+0000000276 00000 n 
+0000000363 00000 n 
+0000012778 00000 n 
+0000012799 00000 n 
+0000012894 00000 n 
+0000012975 00000 n 
+0000030535 00000 n 
+0000030557 00000 n 
+0000030653 00000 n 
+0000030736 00000 n 
+0000041016 00000 n 
+0000041038 00000 n 
+0000041134 00000 n 
+0000041217 00000 n 
+0000046096 00000 n 
+0000046117 00000 n 
+0000046213 00000 n 
+0000046400 00000 n 
+trailer
+<<
+/Size 24
+/Root 23 0 R
+/Info 1 0 R
+>>
+startxref
+46450
+%%EOF

@@ -1,0 +1,13 @@
+[package]
+name = "egui_tema_base"
+version = "0.1.0"
+edition = "2021"
+description = "Biblioteca base universal de temas, paleta semântica e estilo Adwaita para egui (sem dependência de GTK4)."
+license = "BSD-2-Clause"
+
+[features]
+default = ["egui"]
+egui = ["dep:egui"]
+
+[dependencies]
+egui = { version = "0.31", optional = true }

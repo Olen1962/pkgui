@@ -1,0 +1,19 @@
+# Idiomas ativos do PkGUI (um código por linha).
+# Para adicionar um novo idioma, crie po/<codigo>.po a partir de po/pkgui.pot
+# e adicione o código aqui (o build.rs e o motor i18n detetam-no automaticamente).
+en_US
+pt_PT
+pt_BR
+de
+es
+fr
+it
+nl
+pl
+cs
+ru
+uk
+ja
+zh_CN
+zh_TW
+ko

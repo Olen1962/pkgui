@@ -1,0 +1,347 @@
+# Tradução do PkGUI (Nederlands)
+msgid ""
+msgstr ""
+"Project-Id-Version: pkgui 0.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 00:00+0000\n"
+"PO-Revision-Date: 2026-11-27 00:00+0000\n"
+"Language: nl\n"
+"X-Language-Name: Nederlands\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Search packages..."
+msgstr "Zoek pakketten, programma's (bijv. wpctl) of afhankelijkheden..."
+
+msgid "Refresh"
+msgstr "Vernieuwen"
+
+msgid "Update All"
+msgstr "Catalogus bijwerken"
+
+msgid "Upgrade All"
+msgstr "Alles upgraden"
+
+msgid "Light"
+msgstr "Licht"
+
+msgid "Dark"
+msgstr "Donker"
+
+msgid "System"
+msgstr "Systeem"
+
+msgid "Installed"
+msgstr "Geïnstalleerd"
+
+msgid "Available"
+msgstr "Beschikbaar"
+
+msgid "Updates"
+msgstr "Updates"
+
+msgid "Orphans"
+msgstr "Wezen"
+
+msgid "Installed Packages"
+msgstr "Geïnstalleerde pakketten"
+
+msgid "Available Packages"
+msgstr "Beschikbare pakketten"
+
+msgid "Available Updates"
+msgstr "Beschikbare updates"
+
+msgid "Orphan Packages"
+msgstr "Weespakketten"
+
+msgid "Search Results"
+msgstr "Zoekresultaten"
+
+msgid "Remove All Orphans"
+msgstr "Alle wezen verwijderen"
+
+msgid "Install"
+msgstr "Installeren"
+
+msgid "Remove"
+msgstr "Verwijderen"
+
+msgid "Reinstall"
+msgstr "Herinstalleren"
+
+msgid "Manifest"
+msgstr "Manifest"
+
+msgid "Mark Manual"
+msgstr "Als handmatig markeren"
+
+msgid "Mark Auto"
+msgstr "Als automatisch markeren"
+
+msgid "Preferences"
+msgstr "Voorkeuren"
+
+msgid "Quit"
+msgstr "Afsluiten"
+
+msgid "Name"
+msgstr "Naam"
+
+msgid "Description"
+msgstr "Beschrijving"
+
+msgid "Orphan"
+msgstr "Wees"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Manual"
+msgstr "Handmatig"
+
+msgid "1 click: select · Double click: open details"
+msgstr "1 klik: selecteren · Dubbelklik: details"
+
+msgid "1 click: select · Double click: details · first 200"
+msgstr "1 klik: selecteren · Dubbelklik: details · eerste 200"
+
+msgid "No packages found."
+msgstr "Geen pakketten gevonden."
+
+msgid "Search in Available"
+msgstr "Zoeken in Beschikbaar"
+
+msgid "Installed_badge"
+msgstr "✔ Geïnstalleerd"
+
+msgid "Not installed"
+msgstr "Niet geïnstalleerd"
+
+msgid "Automatic dependency"
+msgstr "Automatische afhankelijkheid (Auto)"
+
+msgid "Explicitly installed"
+msgstr "Handmatig geïnstalleerd (Manual)"
+
+msgid "Origin"
+msgstr "Herkomst"
+
+msgid "Categories"
+msgstr "Categorieën"
+
+msgid "Maintainer"
+msgstr "Beheerder"
+
+msgid "License"
+msgstr "Licentie"
+
+msgid "Architecture"
+msgstr "Architectuur"
+
+msgid "Size"
+msgstr "Grootte"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "Install mode"
+msgstr "Installatiemodus"
+
+msgid "Dependencies"
+msgstr "Afhankelijkheden"
+
+msgid "No dependencies."
+msgstr "Geen afhankelijkheden."
+
+msgid "Reverse dependencies"
+msgstr "Omgekeerde afhankelijkheden"
+
+msgid "No packages depend on this one."
+msgstr "Geen pakketten zijn afhankelijk van dit pakket."
+
+msgid "Package Manifest"
+msgstr "Pakketmanifest"
+
+msgid "No manifest recorded for this package yet."
+msgstr "Nog geen manifest geregistreerd voor dit pakket."
+
+msgid "Register Manifest Now"
+msgstr "Manifest nu registreren"
+
+msgid "Protected Package"
+msgstr "Beschermd pakket"
+
+msgid "Simulate Removal"
+msgstr "Verwijdering simuleren"
+
+msgid "Simulate Install"
+msgstr "Installatie simuleren"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Close"
+msgstr "Sluiten"
+
+msgid "... and {count} more NOVOS files"
+msgstr "... en nog {count} NOVOS-bestanden"
+
+msgid "protected"
+msgstr "beschermd"
+
+msgid "Storage: {path}"
+msgstr "Opslag: {path}"
+
+msgid "Register {name}"
+msgstr "{name} registreren"
+
+msgid "Filter package or path..."
+msgstr "Filter pakket of pad..."
+
+msgid "All"
+msgstr "Alle"
+
+msgid "No manifests recorded yet."
+msgstr "Nog geen manifesten geregistreerd."
+
+msgid "Manifests are created automatically when installing a package via PkGUI or pkgui install."
+msgstr "Manifesten worden automatisch aangemaakt bij installatie via PkGUI of `pkgui install`."
+
+msgid "Appearance"
+msgstr "Uiterlijk"
+
+msgid "Language"
+msgstr "Taal"
+
+msgid "Remove {name}"
+msgstr "{name} verwijderen"
+
+msgid "Confirm Removal"
+msgstr "Verwijdering bevestigen"
+
+msgid "Are you sure you want to remove '{name}'?"
+msgstr "Weet u zeker dat u '{name}' wilt verwijderen?"
+
+msgid "Removing (NOVOS): {novos} · Preserved (PARTILHADOS): {part} · $HOME intact: {home}"
+msgstr "Wordt verwijderd (NOVOS): {novos} · Behouden (PARTILHADOS): {part} · $HOME intact: {home}"
+
+msgid "Cascade removal warning!"
+msgstr "Waarschuwing voor trapsgewijze verwijdering!"
+
+msgid "pkg delete will also remove {count} reverse-dependent package(s):"
+msgstr "`pkg delete` zal ook {count} afhankelijke pakket(ten) trapsgewijs verwijderen:"
+
+msgid "Critical desktop/driver packages affected:"
+msgstr "Kritieke bureaublad-/stuurprogrammapakketten getroffen:"
+
+msgid "I understand the cascade impact and want to continue"
+msgstr "Ik begrijp de trapsgewijze gevolgen en wil doorgaan"
+
+msgid "Tip: To protect a dependency from pkg autoremove, mark it as Manual (pkg set -A 0)."
+msgstr "Tip: markeer een afhankelijkheid als Handmatig (`pkg set -A 0`) om deze tegen `pkg autoremove` te beschermen."
+
+msgid "Elapsed time: {secs}s"
+msgstr "Verstreken tijd: {secs}s"
+
+msgid "Loading available packages..."
+msgstr "Beschikbare pakketten laden..."
+
+msgid "Querying FreeBSD repository catalog..."
+msgstr "FreeBSD-pakketcatalogus opvragen (`pkg rquery`)..."
+
+msgid "Synchronizing FreeBSD repositories..."
+msgstr "FreeBSD-pakketbronnen synchroniseren..."
+
+msgid "Repositories synchronized."
+msgstr "Pakketbronnen gesynchroniseerd."
+
+msgid "Upgrading all packages..."
+msgstr "Alle pakketten upgraden..."
+
+msgid "Packages upgraded successfully."
+msgstr "Pakketten succesvol geüpgraded."
+
+msgid "Installing {name}..."
+msgstr "{name} installeren..."
+
+msgid "Simulating installation of {name}..."
+msgstr "Installatie van {name} simuleren..."
+
+msgid "Reinstalling {name}..."
+msgstr "{name} herinstalleren..."
+
+msgid "Removing {name}..."
+msgstr "{name} verwijderen..."
+
+msgid "Simulating removal of {name}..."
+msgstr "Verwijdering van {name} simuleren..."
+
+msgid "Removing orphan packages..."
+msgstr "Weespakketten verwijderen..."
+
+msgid "Orphan packages removed."
+msgstr "Weespakketten verwijderd."
+
+msgid "{name} marked as Manual (automatic=0)."
+msgstr "{name} gemarkeerd als Handmatig (automatic=0)."
+
+msgid "{name} marked as Automatic (automatic=1)."
+msgstr "{name} gemarkeerd als Automatisch (automatic=1)."
+
+msgid "Manifest registered for {name}: {novos} NOVOS, {part} PARTILHADOS."
+msgstr "Manifest voor {name} opgeslagen: {novos} NOVOS, {part} PARTILHADOS."
+
+msgid "{name} is essential for the system and cannot be removed."
+msgstr "{name} is essentieel voor het systeem en kan niet worden verwijderd."
+
+msgid "{name} removed."
+msgstr "{name} verwijderd."
+
+msgid "Reads language catalogs directly from po/*.po"
+msgstr "Leest taalcatalogi rechtstreeks uit po/*.po"
+
+msgid "Manual (man)"
+msgstr "Handleiding (man)"
+
+msgid "System command (e.g. uname, nc)..."
+msgstr "Lokaal commando (bijv. uname, nc)..."
+
+msgid "Open"
+msgstr "Openen"
+
+msgid "Filter in manual..."
+msgstr "Filter in handleiding..."
+
+msgid "No manual pages found in this package."
+msgstr "Dit pakket bevat geen eigen man-pagina's. Hierboven kunt u elk lokaal commando bekijken (bijv. uname, nc)."
+
+msgid "No matching lines in this manual."
+msgstr "Geen overeenkomende regels in deze handleiding."
+
+msgid "Invalid manual query: '{query}'"
+msgstr "Ongeldige handleiding-opvraag: '{query}'"
+
+msgid "No local manual page installed for '{title}'."
+msgstr "Geen lokale man-pagina geïnstalleerd voor '{title}'."
+
+msgid "Related local manual entries:"
+msgstr "Gerelateerde lokale handleidingitems:"
+
+msgid "Simulation"
+msgstr "Simulatie"
+
+msgid "Simulate Reinstall"
+msgstr "Herinstallatie simuleren"
+
+msgid "Update"
+msgstr "Bijwerken"
+
+msgid "Simulate Update"
+msgstr "Update simuleren"
+
+msgid "[Simulation] {action}"
+msgstr "[Simulatie] {action}"
+

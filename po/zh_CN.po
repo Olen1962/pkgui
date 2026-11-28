@@ -1,0 +1,347 @@
+# Tradução do PkGUI (简体中文)
+msgid ""
+msgstr ""
+"Project-Id-Version: pkgui 0.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 00:00+0000\n"
+"PO-Revision-Date: 2026-11-27 00:00+0000\n"
+"Language: zh_CN\n"
+"X-Language-Name: 简体中文\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Search packages..."
+msgstr "搜索软件包、可执行文件（如 wpctl）或依赖项..."
+
+msgid "Refresh"
+msgstr "刷新"
+
+msgid "Update All"
+msgstr "更新目录"
+
+msgid "Upgrade All"
+msgstr "全部升级"
+
+msgid "Light"
+msgstr "浅色"
+
+msgid "Dark"
+msgstr "深色"
+
+msgid "System"
+msgstr "跟随系统"
+
+msgid "Installed"
+msgstr "已安装"
+
+msgid "Available"
+msgstr "可用"
+
+msgid "Updates"
+msgstr "更新"
+
+msgid "Orphans"
+msgstr "孤立包"
+
+msgid "Installed Packages"
+msgstr "已安装软件包"
+
+msgid "Available Packages"
+msgstr "可用软件包"
+
+msgid "Available Updates"
+msgstr "可用更新"
+
+msgid "Orphan Packages"
+msgstr "孤立软件包"
+
+msgid "Search Results"
+msgstr "搜索结果"
+
+msgid "Remove All Orphans"
+msgstr "移除全部孤立包"
+
+msgid "Install"
+msgstr "安装"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "Reinstall"
+msgstr "重新安装"
+
+msgid "Manifest"
+msgstr "清单"
+
+msgid "Mark Manual"
+msgstr "标记为手动"
+
+msgid "Mark Auto"
+msgstr "标记为自动"
+
+msgid "Preferences"
+msgstr "首选项"
+
+msgid "Quit"
+msgstr "退出"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Description"
+msgstr "描述"
+
+msgid "Orphan"
+msgstr "孤立"
+
+msgid "Auto"
+msgstr "自动"
+
+msgid "Manual"
+msgstr "手动"
+
+msgid "1 click: select · Double click: open details"
+msgstr "单击：选择 · 双击：详情"
+
+msgid "1 click: select · Double click: details · first 200"
+msgstr "单击：选择 · 双击：详情 · 前 200 项"
+
+msgid "No packages found."
+msgstr "未找到软件包。"
+
+msgid "Search in Available"
+msgstr "在可用软件中搜索"
+
+msgid "Installed_badge"
+msgstr "✔ 已安装"
+
+msgid "Not installed"
+msgstr "未安装"
+
+msgid "Automatic dependency"
+msgstr "自动依赖 (Auto)"
+
+msgid "Explicitly installed"
+msgstr "手动显式安装 (Manual)"
+
+msgid "Origin"
+msgstr "Ports 来源"
+
+msgid "Categories"
+msgstr "分类"
+
+msgid "Maintainer"
+msgstr "维护者"
+
+msgid "License"
+msgstr "许可证"
+
+msgid "Architecture"
+msgstr "架构"
+
+msgid "Size"
+msgstr "大小"
+
+msgid "Website"
+msgstr "网站"
+
+msgid "Install mode"
+msgstr "安装模式"
+
+msgid "Dependencies"
+msgstr "依赖项"
+
+msgid "No dependencies."
+msgstr "无依赖项。"
+
+msgid "Reverse dependencies"
+msgstr "被以下软件依赖"
+
+msgid "No packages depend on this one."
+msgstr "没有软件包依赖此软件包。"
+
+msgid "Package Manifest"
+msgstr "软件包清单"
+
+msgid "No manifest recorded for this package yet."
+msgstr "尚未记录此软件包的清单。"
+
+msgid "Register Manifest Now"
+msgstr "立即登记清单"
+
+msgid "Protected Package"
+msgstr "受保护软件包"
+
+msgid "Simulate Removal"
+msgstr "模拟移除"
+
+msgid "Simulate Install"
+msgstr "模拟安装"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "... and {count} more NOVOS files"
+msgstr "... 以及另外 {count} 个 NOVOS 文件"
+
+msgid "protected"
+msgstr "受保护"
+
+msgid "Storage: {path}"
+msgstr "存储位置：{path}"
+
+msgid "Register {name}"
+msgstr "登记 {name}"
+
+msgid "Filter package or path..."
+msgstr "筛选软件包或路径..."
+
+msgid "All"
+msgstr "全部"
+
+msgid "No manifests recorded yet."
+msgstr "尚未记录任何清单。"
+
+msgid "Manifests are created automatically when installing a package via PkGUI or pkgui install."
+msgstr "通过 PkGUI 或 `pkgui install` 安装软件包时会自动生成清单。"
+
+msgid "Appearance"
+msgstr "外观"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "Remove {name}"
+msgstr "移除 {name}"
+
+msgid "Confirm Removal"
+msgstr "确认移除"
+
+msgid "Are you sure you want to remove '{name}'?"
+msgstr "确定要移除 '{name}' 吗？"
+
+msgid "Removing (NOVOS): {novos} · Preserved (PARTILHADOS): {part} · $HOME intact: {home}"
+msgstr "将移除 (NOVOS)：{novos} · 保留 (PARTILHADOS)：{part} · $HOME 不变：{home}"
+
+msgid "Cascade removal warning!"
+msgstr "级联移除警告！"
+
+msgid "pkg delete will also remove {count} reverse-dependent package(s):"
+msgstr "`pkg delete` 还将级联移除 {count} 个反向依赖软件包："
+
+msgid "Critical desktop/driver packages affected:"
+msgstr "受影响的关键桌面/驱动软件包："
+
+msgid "I understand the cascade impact and want to continue"
+msgstr "我已了解级联影响并希望继续"
+
+msgid "Tip: To protect a dependency from pkg autoremove, mark it as Manual (pkg set -A 0)."
+msgstr "提示：要保护依赖项不被 `pkg autoremove` 移除，请标记为手动（`pkg set -A 0`）。"
+
+msgid "Elapsed time: {secs}s"
+msgstr "已用时间：{secs}秒"
+
+msgid "Loading available packages..."
+msgstr "正在加载可用软件包..."
+
+msgid "Querying FreeBSD repository catalog..."
+msgstr "正在查询 FreeBSD 软件源目录 (`pkg rquery`)..."
+
+msgid "Synchronizing FreeBSD repositories..."
+msgstr "正在同步 FreeBSD 软件源..."
+
+msgid "Repositories synchronized."
+msgstr "软件源已同步。"
+
+msgid "Upgrading all packages..."
+msgstr "正在升级全部软件包..."
+
+msgid "Packages upgraded successfully."
+msgstr "软件包升级成功。"
+
+msgid "Installing {name}..."
+msgstr "正在安装 {name}..."
+
+msgid "Simulating installation of {name}..."
+msgstr "正在模拟安装 {name}..."
+
+msgid "Reinstalling {name}..."
+msgstr "正在重新安装 {name}..."
+
+msgid "Removing {name}..."
+msgstr "正在移除 {name}..."
+
+msgid "Simulating removal of {name}..."
+msgstr "正在模拟移除 {name}..."
+
+msgid "Removing orphan packages..."
+msgstr "正在清理孤立软件包..."
+
+msgid "Orphan packages removed."
+msgstr "已移除孤立软件包。"
+
+msgid "{name} marked as Manual (automatic=0)."
+msgstr "{name} 已标记为手动 (automatic=0)。"
+
+msgid "{name} marked as Automatic (automatic=1)."
+msgstr "{name} 已标记为自动 (automatic=1)。"
+
+msgid "Manifest registered for {name}: {novos} NOVOS, {part} PARTILHADOS."
+msgstr "已为 {name} 登记清单：{novos} 个 NOVOS，{part} 个 PARTILHADOS。"
+
+msgid "{name} is essential for the system and cannot be removed."
+msgstr "{name} 是系统核心软件包，无法移除。"
+
+msgid "{name} removed."
+msgstr "已移除 {name}。"
+
+msgid "Reads language catalogs directly from po/*.po"
+msgstr "直接从 po/*.po 读取语言目录"
+
+msgid "Manual (man)"
+msgstr "手册 (man)"
+
+msgid "System command (e.g. uname, nc)..."
+msgstr "系统命令（如 uname、nc）..."
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Filter in manual..."
+msgstr "在手册中搜索..."
+
+msgid "No manual pages found in this package."
+msgstr "此软件包未包含自带的 man 手册页。您可在上方输入系统命令（如 uname、nc）进行查阅。"
+
+msgid "No matching lines in this manual."
+msgstr "此手册中没有匹配的行。"
+
+msgid "Invalid manual query: '{query}'"
+msgstr "无效的手册查询：'{query}'"
+
+msgid "No local manual page installed for '{title}'."
+msgstr "本地未安装 '{title}' 的 man 手册页。"
+
+msgid "Related local manual entries:"
+msgstr "相关的本地手册条目："
+
+msgid "Simulation"
+msgstr "模拟"
+
+msgid "Simulate Reinstall"
+msgstr "模拟重新安装"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "Simulate Update"
+msgstr "模拟更新"
+
+msgid "[Simulation] {action}"
+msgstr "[模拟] {action}"
+

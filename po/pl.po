@@ -1,0 +1,347 @@
+# Tradução do PkGUI (Polski)
+msgid ""
+msgstr ""
+"Project-Id-Version: pkgui 0.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 00:00+0000\n"
+"PO-Revision-Date: 2026-11-27 00:00+0000\n"
+"Language: pl\n"
+"X-Language-Name: Polski\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgid "Search packages..."
+msgstr "Szukaj pakietów, binariów (np. wpctl) lub zależności..."
+
+msgid "Refresh"
+msgstr "Odśwież"
+
+msgid "Update All"
+msgstr "Aktualizuj Katalog"
+
+msgid "Upgrade All"
+msgstr "Zaktualizuj Wszystko"
+
+msgid "Light"
+msgstr "Jasny"
+
+msgid "Dark"
+msgstr "Ciemny"
+
+msgid "System"
+msgstr "System"
+
+msgid "Installed"
+msgstr "Zainstalowane"
+
+msgid "Available"
+msgstr "Dostępne"
+
+msgid "Updates"
+msgstr "Aktualizacje"
+
+msgid "Orphans"
+msgstr "Osierocone"
+
+msgid "Installed Packages"
+msgstr "Zainstalowane pakiety"
+
+msgid "Available Packages"
+msgstr "Dostępne pakiety"
+
+msgid "Available Updates"
+msgstr "Dostępne aktualizacje"
+
+msgid "Orphan Packages"
+msgstr "Pakiety osierocone"
+
+msgid "Search Results"
+msgstr "Wyniki wyszukiwania"
+
+msgid "Remove All Orphans"
+msgstr "Usuń wszystkie osierocone"
+
+msgid "Install"
+msgstr "Zainstaluj"
+
+msgid "Remove"
+msgstr "Usuń"
+
+msgid "Reinstall"
+msgstr "Przeinstaluj"
+
+msgid "Manifest"
+msgstr "Manifest"
+
+msgid "Mark Manual"
+msgstr "Usuń automatyzację"
+
+msgid "Mark Auto"
+msgstr "Oznacz jako Auto"
+
+msgid "Preferences"
+msgstr "Preferencje"
+
+msgid "Quit"
+msgstr "Zakończ"
+
+msgid "Name"
+msgstr "Nazwa"
+
+msgid "Description"
+msgstr "Opis"
+
+msgid "Orphan"
+msgstr "Osierocony"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Manual"
+msgstr "Ręczny"
+
+msgid "1 click: select · Double click: open details"
+msgstr "1 klik: zaznacz · Podwójny klik: szczegóły"
+
+msgid "1 click: select · Double click: details · first 200"
+msgstr "1 klik: zaznacz · Podwójny klik: szczegóły · pierwsze 200"
+
+msgid "No packages found."
+msgstr "Nie znaleziono pakietów."
+
+msgid "Search in Available"
+msgstr "Szukaj w Dostępnych"
+
+msgid "Installed_badge"
+msgstr "✔ Zainstalowano"
+
+msgid "Not installed"
+msgstr "Niezainstalowany"
+
+msgid "Automatic dependency"
+msgstr "Zależność automatyczna (Auto)"
+
+msgid "Explicitly installed"
+msgstr "Zainstalowany ręcznie (Manual)"
+
+msgid "Origin"
+msgstr "Pochodzenie"
+
+msgid "Categories"
+msgstr "Kategorie"
+
+msgid "Maintainer"
+msgstr "Opiekun"
+
+msgid "License"
+msgstr "Licencja"
+
+msgid "Architecture"
+msgstr "Architektura"
+
+msgid "Size"
+msgstr "Rozmiar"
+
+msgid "Website"
+msgstr "Strona WWW"
+
+msgid "Install mode"
+msgstr "Tryb instalacji"
+
+msgid "Dependencies"
+msgstr "Zależności"
+
+msgid "No dependencies."
+msgstr "Brak zależności."
+
+msgid "Reverse dependencies"
+msgstr "Zależności odwrotne"
+
+msgid "No packages depend on this one."
+msgstr "Żaden pakiet nie zależy od tego."
+
+msgid "Package Manifest"
+msgstr "Manifest pakietu"
+
+msgid "No manifest recorded for this package yet."
+msgstr "Brak zapisanego manifestu dla tego pakietu."
+
+msgid "Register Manifest Now"
+msgstr "Zapisz manifest teraz"
+
+msgid "Protected Package"
+msgstr "Pakiet chroniony"
+
+msgid "Simulate Removal"
+msgstr "Symuluj usunięcie"
+
+msgid "Simulate Install"
+msgstr "Symuluj instalację"
+
+msgid "Cancel"
+msgstr "Anuluj"
+
+msgid "Close"
+msgstr "Zamknij"
+
+msgid "... and {count} more NOVOS files"
+msgstr "... i jeszcze {count} plików NOVOS"
+
+msgid "protected"
+msgstr "chroniony"
+
+msgid "Storage: {path}"
+msgstr "Magazyn: {path}"
+
+msgid "Register {name}"
+msgstr "Zapisz {name}"
+
+msgid "Filter package or path..."
+msgstr "Filtruj pakiet lub ścieżkę..."
+
+msgid "All"
+msgstr "Wszystkie"
+
+msgid "No manifests recorded yet."
+msgstr "Nie zapisano jeszcze żadnego manifestu."
+
+msgid "Manifests are created automatically when installing a package via PkGUI or pkgui install."
+msgstr "Manifesty są tworzone automatycznie podczas instalacji przez PkGUI lub `pkgui install`."
+
+msgid "Appearance"
+msgstr "Wygląd"
+
+msgid "Language"
+msgstr "Język"
+
+msgid "Remove {name}"
+msgstr "Usuń {name}"
+
+msgid "Confirm Removal"
+msgstr "Potwierdź usunięcie"
+
+msgid "Are you sure you want to remove '{name}'?"
+msgstr "Czy na pewno chcesz usunąć pakiet '{name}'?"
+
+msgid "Removing (NOVOS): {novos} · Preserved (PARTILHADOS): {part} · $HOME intact: {home}"
+msgstr "Usuwane (NOVOS): {novos} · Zachowane (PARTILHADOS): {part} · $HOME nienaruszone: {home}"
+
+msgid "Cascade removal warning!"
+msgstr "Ostrzeżenie przed usunięciem kaskadowym!"
+
+msgid "pkg delete will also remove {count} reverse-dependent package(s):"
+msgstr "`pkg delete` usunie również {count} pakiet(y) zależne kaskadowo:"
+
+msgid "Critical desktop/driver packages affected:"
+msgstr "Krytyczne pakiety pulpitu/sterowników objęte usunięciem:"
+
+msgid "I understand the cascade impact and want to continue"
+msgstr "Rozumiem skutki kaskadowego usunięcia i chcę kontynuować"
+
+msgid "Tip: To protect a dependency from pkg autoremove, mark it as Manual (pkg set -A 0)."
+msgstr "Wskazówka: aby chronić zależność przed `pkg autoremove`, ustaw ją jako Ręczną (`pkg set -A 0`)."
+
+msgid "Elapsed time: {secs}s"
+msgstr "Upłynęło: {secs}s"
+
+msgid "Loading available packages..."
+msgstr "Ładowanie dostępnych pakietów..."
+
+msgid "Querying FreeBSD repository catalog..."
+msgstr "Odpytywanie katalogu FreeBSD (`pkg rquery`)..."
+
+msgid "Synchronizing FreeBSD repositories..."
+msgstr "Synchronizowanie repozytoriów FreeBSD..."
+
+msgid "Repositories synchronized."
+msgstr "Repozytoria zsynchronizowane."
+
+msgid "Upgrading all packages..."
+msgstr "Aktualizowanie wszystkich pakietów..."
+
+msgid "Packages upgraded successfully."
+msgstr "Pakiety zostały zaktualizowane."
+
+msgid "Installing {name}..."
+msgstr "Instalowanie {name}..."
+
+msgid "Simulating installation of {name}..."
+msgstr "Symulowanie instalacji {name}..."
+
+msgid "Reinstalling {name}..."
+msgstr "Przeinstalowywanie {name}..."
+
+msgid "Removing {name}..."
+msgstr "Usuwanie {name}..."
+
+msgid "Simulating removal of {name}..."
+msgstr "Symulowanie usunięcia {name}..."
+
+msgid "Removing orphan packages..."
+msgstr "Usuwanie osieroconych pakietów..."
+
+msgid "Orphan packages removed."
+msgstr "Osierocone pakiety usunięte."
+
+msgid "{name} marked as Manual (automatic=0)."
+msgstr "{name} oznaczono jako Ręczny (automatic=0)."
+
+msgid "{name} marked as Automatic (automatic=1)."
+msgstr "{name} oznaczono jako Automatyczny (automatic=1)."
+
+msgid "Manifest registered for {name}: {novos} NOVOS, {part} PARTILHADOS."
+msgstr "Zapisano manifest dla {name}: {novos} NOVOS, {part} PARTILHADOS."
+
+msgid "{name} is essential for the system and cannot be removed."
+msgstr "Pakiet '{name}' jest kluczowy dla systemu i nie może zostać usunięty."
+
+msgid "{name} removed."
+msgstr "Usunięto {name}."
+
+msgid "Reads language catalogs directly from po/*.po"
+msgstr "Odczytuje katalogi językowe bezpośrednio z po/*.po"
+
+msgid "Manual (man)"
+msgstr "Podręcznik (man)"
+
+msgid "System command (e.g. uname, nc)..."
+msgstr "Polecenie lokalne (np. uname, nc)..."
+
+msgid "Open"
+msgstr "Otwórz"
+
+msgid "Filter in manual..."
+msgstr "Filtruj w podręczniku..."
+
+msgid "No manual pages found in this package."
+msgstr "Ten pakiet nie zawiera własnych stron podręcznika. Powyżej możesz sprawdzić zainstalowane polecenie (np. uname, nc)."
+
+msgid "No matching lines in this manual."
+msgstr "Brak pasujących wierszy w tym podręczniku."
+
+msgid "Invalid manual query: '{query}'"
+msgstr "Nieprawidłowe zapytanie o podręcznik: '{query}'"
+
+msgid "No local manual page installed for '{title}'."
+msgstr "Brak zainstalowanej lokalnie strony podręcznika dla '{title}'."
+
+msgid "Related local manual entries:"
+msgstr "Powiązane lokalne wpisy podręcznika:"
+
+msgid "Simulation"
+msgstr "Symulacja"
+
+msgid "Simulate Reinstall"
+msgstr "Symuluj reinstalację"
+
+msgid "Update"
+msgstr "Aktualizuj"
+
+msgid "Simulate Update"
+msgstr "Symuluj aktualizację"
+
+msgid "[Simulation] {action}"
+msgstr "[Symulacja] {action}"
+

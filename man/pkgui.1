@@ -1,0 +1,326 @@
+.\" Manual FreeBSD (mdoc) para o PkGUI (pkgui)
+.Dd November 27, 2026
+.Dt PKGUI 1
+.Os FreeBSD
+.Sh NAME
+.Nm pkgui
+.Nd graphical FreeBSD pkg software manager and atomic manifest auditor
+.Sh SYNOPSIS
+.Nm
+.Op Fl -dry-run
+.Op Fl -elevate Ar mode
+.Op Fl -manifest-dir Ar dir
+.Op Fl -tema Ar theme
+.Op Cm gui
+.Nm
+.Op Ar global-options
+.Cm install Ar package
+.Op Fl -home-config Ar pattern ...
+.Nm
+.Op Ar global-options
+.Cm remove Ar package
+.Nm
+.Op Ar global-options
+.Cm set-auto Ar package
+.Op Fl -auto
+.Nm
+.Op Ar global-options
+.Cm info Ar package
+.Sh DESCRIPTION
+.Nm
+(PkGUI) is a native Rust and
+.Xr egui 3
+desktop software manager and command-line utility built on top of FreeBSD
+.Xr pkg 8 .
+It tracks every file installed by managed packages using atomic JSON manifests,
+classifying paths into exclusive
+.Pq Sy NOVOS
+and shared
+.Pq Sy PARTILHADOS
+resources while strictly protecting user files inside
+.Ev $HOME .
+.Pp
+When invoked without a subcommand,
+.Nm
+starts the graphical desktop interface.
+.Sh OPTIONS
+The following global options apply to both GUI startup and CLI subcommands:
+.Bl -tag -width "--manifest-dir dir"
+.It Fl -dry-run
+Simulate package operations via
+.Ql pkg -n
+without altering installed packages, system files, or JSON manifests.
+.It Fl -elevate Ar mode
+Select privilege escalation backend for write operations.
+Supported values are:
+.Cm auto
+(default; prefers
+.Xr pkexec 1 ,
+then
+.Xr doas 1 ,
+then
+.Xr sudo 8 ) ,
+.Cm root ,
+.Cm pkexec ,
+.Cm doas ,
+and
+.Cm sudo .
+.It Fl -manifest-dir Ar dir
+Override the directory where package manifest
+.Pa *.json
+files are read and written.
+.It Fl -tema Ar theme
+Select initial GUI appearance:
+.Cm claro
+(light),
+.Cm escuro
+(dark),
+or
+.Cm sistema
+(system).
+.El
+.Sh COMMANDS
+.Bl -tag -width "set-auto"
+.It Cm gui
+Start the graphical
+.Xr egui 3
+interface (default action when no subcommand is specified).
+.It Cm install Ar package Op Fl -home-config Ar pattern ...
+Install
+.Ar package
+via
+.Xr pkg-install 8 ,
+inspect its installed files, classify
+.Sy NOVOS
+vs
+.Sy PARTILHADOS
+entries, record optional relative
+.Ev $HOME
+configuration patterns, and write the updated JSON manifest atomically.
+.It Cm remove Ar package
+Analyze reverse dependencies and cascade removal impact, plan safe removal
+preserving
+.Sy PARTILHADOS
+and
+.Ev $HOME
+paths, and execute
+.Xr pkg-delete 8 .
+.It Cm set-auto Ar package Op Fl -auto
+Change the
+.Xr pkg 8
+automatic flag for an installed package.
+By default sets manual mode
+.Pq Ql pkg set -y -A 0 ,
+protecting the package from
+.Xr pkg-autoremove 8 .
+Pass
+.Fl -auto
+to mark it as an automatic dependency
+.Pq Ql pkg set -y -A 1 .
+.It Cm info Ar package
+Display the recorded JSON manifest for
+.Ar package
+(showing
+.Sy NOVOS ,
+.Sy PARTILHADOS
+with
+.Ql referenced_by ,
+and protected
+.Ev $HOME
+entries).
+.El
+.Sh GRAPHICAL INTERFACE
+.Ss Top Bar
+Provides unified live search across package names, descriptions, Ports origins,
+installed binaries/files, direct dependencies, and optional
+.Xr pkg-provides 8
+catalog results, alongside the
+.Cm Dry-run
+toggle,
+.Cm Refresh ,
+.Cm Update All
+.Pq Ql pkg update ,
+.Cm Upgrade All
+.Pq Ql pkg upgrade -y ,
+and instant theme switcher.
+.Ss Left Sidebar
+Organized into three blocks:
+.Bl -bullet -compact
+.It
+Views:
+.Cm Installed
+(sorted newest first),
+.Cm Available ,
+.Cm Updates ,
+and
+.Cm Orphans
+(with
+.Cm Remove All Orphans ) .
+.It
+Contextual package actions:
+.Cm Install ,
+.Cm Remove ,
+.Cm Reinstall ,
+.Cm Mark Manual / Mark Auto ,
+and
+.Cm Manifest .
+.It
+Application controls:
+.Cm Preferences
+and
+.Cm Quit .
+.El
+.Ss Package Details & Local Manual Viewer
+Double-clicking any package opens its Details dialog with metadata, clickable
+dependencies, reverse dependencies, and manifest breakdown.
+For installed packages, the footer provides two rows of actions:
+.Cm Mark Manual / Mark Auto
+and
+.Cm Manual (man)
+on the top row;
+.Cm Cancel ,
+.Cm Reinstall ,
+and
+.Cm Remove
+on the bottom row.
+The
+.Cm Manual (man)
+button is available exclusively for installed packages and opens an offline
+FreeBSD
+.Xr man 1
+reader showing the package's own manual pages as well as local system commands
+(such as
+.Xr uname 1 ,
+.Xr nc 1 ,
+.Xr pkg 8 ,
+or
+.Nm ) .
+.Ss Manifest & Preferences Dialogs
+The
+.Cm Manifest
+dialog lists recorded manifests newest-first, lets you filter by package/path
+and category
+.Pq Cm All , NOVOS , PARTILHADOS , $HOME ,
+and register already-installed packages on demand.
+The
+.Cm Preferences
+dialog configures appearance and interface language via a dynamic selector
+reading GNU gettext catalogs directly from
+.Pa po/*.po
+(including
+.Cm en_US ,
+.Cm pt_PT ,
+.Cm pt_BR ,
+.Cm de ,
+.Cm es ,
+.Cm fr ,
+.Cm it ,
+.Cm nl ,
+.Cm pl ,
+.Cm cs ,
+.Cm ru ,
+.Cm uk ,
+.Cm ja ,
+.Cm zh_CN ,
+.Cm zh_TW ,
+and
+.Cm ko ) .
+Pressing
+.Aq Esc
+closes the topmost open modal dialog.
+.Sh MANIFEST TRACKING
+Every resource path installed by a package is stored as a canonical path:
+.Bl -tag -width "PARTILHADOS" -compact
+.It Sy NOVOS
+Paths exclusively owned by a single package
+.Pq Ql referenced_by.len() == 1 .
+.It Sy PARTILHADOS
+Paths referenced by multiple installed packages; automatically promoted on
+collision and preserved until the last owner is removed.
+.It Sy $HOME
+User configuration paths under
+.Ev $HOME
+are never deleted automatically during removal.
+.El
+.Pp
+Critical FreeBSD packages
+.Pq Ql pkg , AppStream , xorg , xfce4
+are protected against accidental removal, and cascade removals affecting sensitive
+desktop or driver packages
+.Pq Ql nvidia* , xfce* , xorg* , drm-* , mesa-* , wayland
+require explicit confirmation.
+.Sh ENVIRONMENT
+.Bl -tag -width "PKGUI_PKEXEC_BIN"
+.It Ev PKGUI_PKG_BIN
+Override path to the
+.Xr pkg 8
+binary.
+.It Ev PKGUI_PKEXEC_BIN
+Override path to the
+.Xr pkexec 1
+graphical elevation helper.
+.It Ev PKGUI_LOCALEDIR
+Custom directory containing compiled GNU gettext
+.Pa LC_MESSAGES/pkgui.mo
+catalogs.
+.It Ev PKGUI_PODIR
+Custom directory containing runtime
+.Pa *.po
+catalogs loaded dynamically by the language selector.
+.It Ev PKGUI_DEBUG_KEYS
+When set to
+.Ql 1 ,
+logs keyboard events received by
+.Xr egui 3
+to standard error for X11/Wayland troubleshooting.
+.It Ev XDG_DATA_HOME , XDG_CONFIG_HOME
+Standard XDG base directories for manifest storage and saved settings.
+.El
+.Sh FILES
+.Bl -tag -width "~/.local/share/pkgui/manifests/*.json"
+.It Pa ~/.local/share/pkgui/manifests/*.json
+Per-package manifest files when running as a regular user.
+.It Pa /var/db/pkgtrace/manifests/*.json
+System manifest directory when running as
+.Ql root .
+.It Pa ~/.config/pkgui/settings.conf
+Saved GUI theme and language preferences.
+.It Pa /usr/local/share/pkgui/po/*.po
+Optional system directory for dynamic GNU gettext
+.Pa .po
+catalogs.
+.El
+.Sh EXAMPLES
+Start the GUI in dry-run simulation mode:
+.Pp
+.Dl "pkgui --dry-run"
+.Pp
+Simulate installing
+.Ql dosbox
+via
+.Xr doas 1 :
+.Pp
+.Dl "pkgui --dry-run --elevate doas install dosbox"
+.Pp
+Protect an automatic dependency from
+.Xr pkg-autoremove 8 :
+.Pp
+.Dl "pkgui set-auto wireplumber"
+.Pp
+Install this manual page on FreeBSD:
+.Pp
+.Dl "doas install -m 0644 man/pkgui.1 /usr/local/share/man/man1/pkgui.1"
+.Sh SEE ALSO
+.Xr apropos 1 ,
+.Xr doas 1 ,
+.Xr man 1 ,
+.Xr pkexec 1 ,
+.Xr pkg 8 ,
+.Xr pkg-delete 8 ,
+.Xr pkg-info 8 ,
+.Xr pkg-install 8 ,
+.Xr pkg-query 8 ,
+.Xr pkg-set 8 ,
+.Xr sudo 8
+.Sh AUTHORS
+PkGUI Project for FreeBSD.

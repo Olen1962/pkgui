@@ -1,0 +1,347 @@
+# Tradução do PkGUI (日本語)
+msgid ""
+msgstr ""
+"Project-Id-Version: pkgui 0.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 00:00+0000\n"
+"PO-Revision-Date: 2026-11-27 00:00+0000\n"
+"Language: ja\n"
+"X-Language-Name: 日本語\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Search packages..."
+msgstr "パッケージ、バイナリ (例: wpctl)、依存関係を検索..."
+
+msgid "Refresh"
+msgstr "再読み込み"
+
+msgid "Update All"
+msgstr "カタログ更新"
+
+msgid "Upgrade All"
+msgstr "すべてアップグレード"
+
+msgid "Light"
+msgstr "ライト"
+
+msgid "Dark"
+msgstr "ダーク"
+
+msgid "System"
+msgstr "システム"
+
+msgid "Installed"
+msgstr "インストール済み"
+
+msgid "Available"
+msgstr "利用可能"
+
+msgid "Updates"
+msgstr "アップデート"
+
+msgid "Orphans"
+msgstr "孤立パッケージ"
+
+msgid "Installed Packages"
+msgstr "インストール済みパッケージ"
+
+msgid "Available Packages"
+msgstr "利用可能なパッケージ"
+
+msgid "Available Updates"
+msgstr "利用可能なアップデート"
+
+msgid "Orphan Packages"
+msgstr "孤立パッケージ"
+
+msgid "Search Results"
+msgstr "検索結果"
+
+msgid "Remove All Orphans"
+msgstr "孤立パッケージをすべて削除"
+
+msgid "Install"
+msgstr "インストール"
+
+msgid "Remove"
+msgstr "削除"
+
+msgid "Reinstall"
+msgstr "再インストール"
+
+msgid "Manifest"
+msgstr "マニフェスト"
+
+msgid "Mark Manual"
+msgstr "手動に設定"
+
+msgid "Mark Auto"
+msgstr "自動に設定"
+
+msgid "Preferences"
+msgstr "設定"
+
+msgid "Quit"
+msgstr "終了"
+
+msgid "Name"
+msgstr "名前"
+
+msgid "Description"
+msgstr "説明"
+
+msgid "Orphan"
+msgstr "孤立"
+
+msgid "Auto"
+msgstr "自動"
+
+msgid "Manual"
+msgstr "手動"
+
+msgid "1 click: select · Double click: open details"
+msgstr "クリック: 選択 · ダブルクリック: 詳細"
+
+msgid "1 click: select · Double click: details · first 200"
+msgstr "クリック: 選択 · ダブルクリック: 詳細 · 上位200件"
+
+msgid "No packages found."
+msgstr "パッケージが見つかりません。"
+
+msgid "Search in Available"
+msgstr "利用可能から検索"
+
+msgid "Installed_badge"
+msgstr "✔ インストール済み"
+
+msgid "Not installed"
+msgstr "未インストール"
+
+msgid "Automatic dependency"
+msgstr "自動依存関係 (Auto)"
+
+msgid "Explicitly installed"
+msgstr "明示的にインストール (Manual)"
+
+msgid "Origin"
+msgstr "オリジン"
+
+msgid "Categories"
+msgstr "カテゴリ"
+
+msgid "Maintainer"
+msgstr "メンテナ"
+
+msgid "License"
+msgstr "ライセンス"
+
+msgid "Architecture"
+msgstr "アーキテクチャ"
+
+msgid "Size"
+msgstr "サイズ"
+
+msgid "Website"
+msgstr "Webサイト"
+
+msgid "Install mode"
+msgstr "インストール種別"
+
+msgid "Dependencies"
+msgstr "依存関係"
+
+msgid "No dependencies."
+msgstr "依存関係はありません。"
+
+msgid "Reverse dependencies"
+msgstr "逆依存関係"
+
+msgid "No packages depend on this one."
+msgstr "このパッケージに依存するパッケージはありません。"
+
+msgid "Package Manifest"
+msgstr "パッケージマニフェスト"
+
+msgid "No manifest recorded for this package yet."
+msgstr "このパッケージのマニフェストはまだ記録されていません。"
+
+msgid "Register Manifest Now"
+msgstr "今すぐマニフェストを登録"
+
+msgid "Protected Package"
+msgstr "保護されたパッケージ"
+
+msgid "Simulate Removal"
+msgstr "削除をシミュレート"
+
+msgid "Simulate Install"
+msgstr "インストールをシミュレート"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "... and {count} more NOVOS files"
+msgstr "... 他 {count} 個の NOVOS ファイル"
+
+msgid "protected"
+msgstr "保護"
+
+msgid "Storage: {path}"
+msgstr "保存先: {path}"
+
+msgid "Register {name}"
+msgstr "{name} を登録"
+
+msgid "Filter package or path..."
+msgstr "パッケージまたはパスで絞り込み..."
+
+msgid "All"
+msgstr "すべて"
+
+msgid "No manifests recorded yet."
+msgstr "まだマニフェストが記録されていません。"
+
+msgid "Manifests are created automatically when installing a package via PkGUI or pkgui install."
+msgstr "PkGUI または `pkgui install` でインストールするとマニフェストが自動作成されます。"
+
+msgid "Appearance"
+msgstr "外観"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "Remove {name}"
+msgstr "{name} を削除"
+
+msgid "Confirm Removal"
+msgstr "削除の確認"
+
+msgid "Are you sure you want to remove '{name}'?"
+msgstr "'{name}' を削除してもよろしいですか？"
+
+msgid "Removing (NOVOS): {novos} · Preserved (PARTILHADOS): {part} · $HOME intact: {home}"
+msgstr "削除 (NOVOS): {novos} · 保持 (PARTILHADOS): {part} · $HOME 保護: {home}"
+
+msgid "Cascade removal warning!"
+msgstr "連鎖削除の警告！"
+
+msgid "pkg delete will also remove {count} reverse-dependent package(s):"
+msgstr "`pkg delete` は連鎖的に {count} 個の逆依存パッケージも削除します:"
+
+msgid "Critical desktop/driver packages affected:"
+msgstr "影響を受ける重要なデスクトップ/ドライバパッケージ:"
+
+msgid "I understand the cascade impact and want to continue"
+msgstr "連鎖削除の影響を理解した上で続行します"
+
+msgid "Tip: To protect a dependency from pkg autoremove, mark it as Manual (pkg set -A 0)."
+msgstr "ヒント: 依存関係を `pkg autoremove` から保護するには手動に設定 (`pkg set -A 0`) してください。"
+
+msgid "Elapsed time: {secs}s"
+msgstr "経過時間: {secs}秒"
+
+msgid "Loading available packages..."
+msgstr "利用可能なパッケージを読み込み中..."
+
+msgid "Querying FreeBSD repository catalog..."
+msgstr "FreeBSD リポジトリカタログを照会中 (`pkg rquery`)..."
+
+msgid "Synchronizing FreeBSD repositories..."
+msgstr "FreeBSD リポジトリを同期中..."
+
+msgid "Repositories synchronized."
+msgstr "リポジトリを同期しました。"
+
+msgid "Upgrading all packages..."
+msgstr "すべてのパッケージをアップグレード中..."
+
+msgid "Packages upgraded successfully."
+msgstr "パッケージをアップグレードしました。"
+
+msgid "Installing {name}..."
+msgstr "{name} をインストール中..."
+
+msgid "Simulating installation of {name}..."
+msgstr "{name} のインストールをシミュレート中..."
+
+msgid "Reinstalling {name}..."
+msgstr "{name} を再インストール中..."
+
+msgid "Removing {name}..."
+msgstr "{name} を削除中..."
+
+msgid "Simulating removal of {name}..."
+msgstr "{name} の削除をシミュレート中..."
+
+msgid "Removing orphan packages..."
+msgstr "孤立パッケージを削除中..."
+
+msgid "Orphan packages removed."
+msgstr "孤立パッケージを削除しました。"
+
+msgid "{name} marked as Manual (automatic=0)."
+msgstr "{name} を手動 (automatic=0) に設定しました。"
+
+msgid "{name} marked as Automatic (automatic=1)."
+msgstr "{name} を自動 (automatic=1) に設定しました。"
+
+msgid "Manifest registered for {name}: {novos} NOVOS, {part} PARTILHADOS."
+msgstr "{name} のマニフェストを登録しました: {novos} NOVOS, {part} PARTILHADOS."
+
+msgid "{name} is essential for the system and cannot be removed."
+msgstr "{name} はシステムに不可欠なため削除できません。"
+
+msgid "{name} removed."
+msgstr "{name} を削除しました。"
+
+msgid "Reads language catalogs directly from po/*.po"
+msgstr "po/*.po から言語カタログを直接読み込みます"
+
+msgid "Manual (man)"
+msgstr "マニュアル (man)"
+
+msgid "System command (e.g. uname, nc)..."
+msgstr "システムコマンド (例: uname, nc)..."
+
+msgid "Open"
+msgstr "開く"
+
+msgid "Filter in manual..."
+msgstr "マニュアル内を検索..."
+
+msgid "No manual pages found in this package."
+msgstr "このパッケージには独自の man ページがありません。上の入力欄からローカルコマンド (例: uname, nc) を参照できます。"
+
+msgid "No matching lines in this manual."
+msgstr "このマニュアルに一致する行はありません。"
+
+msgid "Invalid manual query: '{query}'"
+msgstr "無効なマニュアル指定です: '{query}'"
+
+msgid "No local manual page installed for '{title}'."
+msgstr "'{title}' のローカル man ページが見つかりません。"
+
+msgid "Related local manual entries:"
+msgstr "関連するローカルマニュアル項目:"
+
+msgid "Simulation"
+msgstr "シミュレーション"
+
+msgid "Simulate Reinstall"
+msgstr "再インストールをシミュレート"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "Simulate Update"
+msgstr "更新をシミュレート"
+
+msgid "[Simulation] {action}"
+msgstr "[シミュレーション] {action}"
+

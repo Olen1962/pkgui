@@ -1,0 +1,347 @@
+# Tradução do PkGUI (Русский)
+msgid ""
+msgstr ""
+"Project-Id-Version: pkgui 0.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 00:00+0000\n"
+"PO-Revision-Date: 2026-11-27 00:00+0000\n"
+"Language: ru\n"
+"X-Language-Name: Русский\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgid "Search packages..."
+msgstr "Поиск пакетов, бинарных файлов (напр. wpctl) или зависимостей..."
+
+msgid "Refresh"
+msgstr "Обновить"
+
+msgid "Update All"
+msgstr "Обновить каталог"
+
+msgid "Upgrade All"
+msgstr "Обновить всё"
+
+msgid "Light"
+msgstr "Светлая"
+
+msgid "Dark"
+msgstr "Тёмная"
+
+msgid "System"
+msgstr "Системная"
+
+msgid "Installed"
+msgstr "Установленные"
+
+msgid "Available"
+msgstr "Доступные"
+
+msgid "Updates"
+msgstr "Обновления"
+
+msgid "Orphans"
+msgstr "Сироты"
+
+msgid "Installed Packages"
+msgstr "Установленные пакеты"
+
+msgid "Available Packages"
+msgstr "Доступные пакеты"
+
+msgid "Available Updates"
+msgstr "Доступные обновления"
+
+msgid "Orphan Packages"
+msgstr "Пакеты-сироты"
+
+msgid "Search Results"
+msgstr "Результаты поиска"
+
+msgid "Remove All Orphans"
+msgstr "Удалить всех сирот"
+
+msgid "Install"
+msgstr "Установить"
+
+msgid "Remove"
+msgstr "Удалить"
+
+msgid "Reinstall"
+msgstr "Переустановить"
+
+msgid "Manifest"
+msgstr "Манифест"
+
+msgid "Mark Manual"
+msgstr "Снять авто"
+
+msgid "Mark Auto"
+msgstr "Пометить авто"
+
+msgid "Preferences"
+msgstr "Настройки"
+
+msgid "Quit"
+msgstr "Выход"
+
+msgid "Name"
+msgstr "Имя"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "Orphan"
+msgstr "Сирота"
+
+msgid "Auto"
+msgstr "Авто"
+
+msgid "Manual"
+msgstr "Вручную"
+
+msgid "1 click: select · Double click: open details"
+msgstr "1 клик: выбрать · Двойной клик: подробности"
+
+msgid "1 click: select · Double click: details · first 200"
+msgstr "1 клик: выбрать · Двойной клик: подробности · первые 200"
+
+msgid "No packages found."
+msgstr "Пакеты не найдены."
+
+msgid "Search in Available"
+msgstr "Искать в доступных"
+
+msgid "Installed_badge"
+msgstr "✔ Установлен"
+
+msgid "Not installed"
+msgstr "Не установлен"
+
+msgid "Automatic dependency"
+msgstr "Автоматическая зависимость (Auto)"
+
+msgid "Explicitly installed"
+msgstr "Установлен вручную (Manual)"
+
+msgid "Origin"
+msgstr "Источник"
+
+msgid "Categories"
+msgstr "Категории"
+
+msgid "Maintainer"
+msgstr "Сопровождающий"
+
+msgid "License"
+msgstr "Лицензия"
+
+msgid "Architecture"
+msgstr "Архитектура"
+
+msgid "Size"
+msgstr "Размер"
+
+msgid "Website"
+msgstr "Веб-сайт"
+
+msgid "Install mode"
+msgstr "Режим установки"
+
+msgid "Dependencies"
+msgstr "Зависимости"
+
+msgid "No dependencies."
+msgstr "Нет зависимостей."
+
+msgid "Reverse dependencies"
+msgstr "Обратные зависимости"
+
+msgid "No packages depend on this one."
+msgstr "От этого пакета ничего не зависит."
+
+msgid "Package Manifest"
+msgstr "Манифест пакета"
+
+msgid "No manifest recorded for this package yet."
+msgstr "Манифест для этого пакета ещё не сохранён."
+
+msgid "Register Manifest Now"
+msgstr "Зарегистрировать манифест"
+
+msgid "Protected Package"
+msgstr "Защищённый пакет"
+
+msgid "Simulate Removal"
+msgstr "Симулировать удаление"
+
+msgid "Simulate Install"
+msgstr "Симулировать установку"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "... and {count} more NOVOS files"
+msgstr "... и ещё {count} файлов NOVOS"
+
+msgid "protected"
+msgstr "защищено"
+
+msgid "Storage: {path}"
+msgstr "Хранилище: {path}"
+
+msgid "Register {name}"
+msgstr "Зарегистрировать {name}"
+
+msgid "Filter package or path..."
+msgstr "Фильтр по пакету или пути..."
+
+msgid "All"
+msgstr "Все"
+
+msgid "No manifests recorded yet."
+msgstr "Манифесты ещё не сохранены."
+
+msgid "Manifests are created automatically when installing a package via PkGUI or pkgui install."
+msgstr "Манифесты создаются автоматически при установке через PkGUI или `pkgui install`."
+
+msgid "Appearance"
+msgstr "Оформление"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Remove {name}"
+msgstr "Удалить {name}"
+
+msgid "Confirm Removal"
+msgstr "Подтвердить удаление"
+
+msgid "Are you sure you want to remove '{name}'?"
+msgstr "Вы действительно хотите удалить «{name}»?"
+
+msgid "Removing (NOVOS): {novos} · Preserved (PARTILHADOS): {part} · $HOME intact: {home}"
+msgstr "Будет удалено (NOVOS): {novos} · Сохранено (PARTILHADOS): {part} · $HOME нетронут: {home}"
+
+msgid "Cascade removal warning!"
+msgstr "Предупреждение о каскадном удалении!"
+
+msgid "pkg delete will also remove {count} reverse-dependent package(s):"
+msgstr "`pkg delete` также удалит каскадно {count} зависимых пакетов:"
+
+msgid "Critical desktop/driver packages affected:"
+msgstr "Затронуты критические пакеты рабочего стола/драйверов:"
+
+msgid "I understand the cascade impact and want to continue"
+msgstr "Я понимаю последствия каскадного удаления и хочу продолжить"
+
+msgid "Tip: To protect a dependency from pkg autoremove, mark it as Manual (pkg set -A 0)."
+msgstr "Совет: чтобы защитить зависимость от `pkg autoremove`, отметьте её как Manual (`pkg set -A 0`)."
+
+msgid "Elapsed time: {secs}s"
+msgstr "Прошло времени: {secs}с"
+
+msgid "Loading available packages..."
+msgstr "Загрузка доступных пакетов..."
+
+msgid "Querying FreeBSD repository catalog..."
+msgstr "Запрос каталога репозитория FreeBSD (`pkg rquery`)..."
+
+msgid "Synchronizing FreeBSD repositories..."
+msgstr "Синхронизация репозиториев FreeBSD..."
+
+msgid "Repositories synchronized."
+msgstr "Репозитории синхронизированы."
+
+msgid "Upgrading all packages..."
+msgstr "Обновление всех пакетов..."
+
+msgid "Packages upgraded successfully."
+msgstr "Пакеты успешно обновлены."
+
+msgid "Installing {name}..."
+msgstr "Установка {name}..."
+
+msgid "Simulating installation of {name}..."
+msgstr "Симуляция установки {name}..."
+
+msgid "Reinstalling {name}..."
+msgstr "Переустановка {name}..."
+
+msgid "Removing {name}..."
+msgstr "Удаление {name}..."
+
+msgid "Simulating removal of {name}..."
+msgstr "Симуляция удаления {name}..."
+
+msgid "Removing orphan packages..."
+msgstr "Удаление пакетов-сирот..."
+
+msgid "Orphan packages removed."
+msgstr "Пакеты-сироты удалены."
+
+msgid "{name} marked as Manual (automatic=0)."
+msgstr "{name} отмечен как Manual (automatic=0)."
+
+msgid "{name} marked as Automatic (automatic=1)."
+msgstr "{name} отмечен как Auto (automatic=1)."
+
+msgid "Manifest registered for {name}: {novos} NOVOS, {part} PARTILHADOS."
+msgstr "Манифест для {name} сохранён: {novos} NOVOS, {part} PARTILHADOS."
+
+msgid "{name} is essential for the system and cannot be removed."
+msgstr "Пакет «{name}» критичен для системы и не может быть удалён."
+
+msgid "{name} removed."
+msgstr "{name} удалён."
+
+msgid "Reads language catalogs directly from po/*.po"
+msgstr "Считывает языковые каталоги напрямую из po/*.po"
+
+msgid "Manual (man)"
+msgstr "Справка (man)"
+
+msgid "System command (e.g. uname, nc)..."
+msgstr "Локальная команда (напр. uname, nc)..."
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Filter in manual..."
+msgstr "Поиск в справке..."
+
+msgid "No manual pages found in this package."
+msgstr "Этот пакет не содержит собственных man-страниц. Выше можно открыть любую локальную команду (напр. uname, nc)."
+
+msgid "No matching lines in this manual."
+msgstr "Совпадающих строк в этой справке не найдено."
+
+msgid "Invalid manual query: '{query}'"
+msgstr "Некорректный запрос справки: «{query}»"
+
+msgid "No local manual page installed for '{title}'."
+msgstr "Локальная страница man для «{title}» не установлена."
+
+msgid "Related local manual entries:"
+msgstr "Похожие локальные разделы справки:"
+
+msgid "Simulation"
+msgstr "Симуляция"
+
+msgid "Simulate Reinstall"
+msgstr "Симулировать переустановку"
+
+msgid "Update"
+msgstr "Обновить"
+
+msgid "Simulate Update"
+msgstr "Симулировать обновление"
+
+msgid "[Simulation] {action}"
+msgstr "[Симуляция] {action}"
+

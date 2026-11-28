@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <style>
+    table.head, table.foot { width: 100%; }
+    td.head-rtitle, td.foot-os { text-align: right; }
+    td.head-vol { text-align: center; }
+    .Nd, .Bf, .Op { display: inline; }
+    .Pa, .Ad { font-style: italic; }
+    .Ms { font-weight: bold; }
+    .Bl-diag > dt { font-weight: bold; }
+    code.Nm, .Fl, .Cm, .Ic, code.In, .Fd, .Fn, .Cd { font-weight: bold;
+      font-family: inherit; }
+  </style>
+  <title>PKGUI(1)</title>
+</head>
+<!-- This is an automatically generated file.  Do not edit.
+   Manual FreeBSD (mdoc) para o PkGUI (pkgui)
+ -->
+<body>
+<div class="head" role="doc-pageheader" aria-label="Manual header
+  line"><span class="head-ltitle">PKGUI(1)</span> <span class="head-vol">FreeBSD
+  General Commands Manual</span> <span class="head-rtitle">PKGUI(1)</span></div>
+<main class="manual-text">
+<section class="Sh">
+<h2 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h2>
+<p class="Pp"><code class="Nm">pkgui</code> &#x2014;
+    <span class="Nd" role="doc-subtitle">graphical FreeBSD pkg software manager
+    and atomic manifest auditor</span></p>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h2>
+<table class="Nm">
+  <tr>
+    <td><code class="Nm">pkgui</code></td>
+    <td>[<code class="Fl">--dry-run</code>] [<code class="Fl">--elevate</code>
+      <var class="Ar">mode</var>] [<code class="Fl">--manifest-dir</code>
+      <var class="Ar">dir</var>] [<code class="Fl">--tema</code>
+      <var class="Ar">theme</var>] [<code class="Cm">gui</code>]</td>
+  </tr>
+</table>
+<br/>
+<table class="Nm">
+  <tr>
+    <td><code class="Nm">pkgui</code></td>
+    <td>[<var class="Ar">global-options</var>] <code class="Cm">install</code>
+      <var class="Ar">package</var> [<code class="Fl">--home-config</code>
+      <var class="Ar">pattern ...</var>]</td>
+  </tr>
+</table>
+<br/>
+<table class="Nm">
+  <tr>
+    <td><code class="Nm">pkgui</code></td>
+    <td>[<var class="Ar">global-options</var>] <code class="Cm">remove</code>
+      <var class="Ar">package</var></td>
+  </tr>
+</table>
+<br/>
+<table class="Nm">
+  <tr>
+    <td><code class="Nm">pkgui</code></td>
+    <td>[<var class="Ar">global-options</var>] <code class="Cm">set-auto</code>
+      <var class="Ar">package</var> [<code class="Fl">--auto</code>]</td>
+  </tr>
+</table>
+<br/>
+<table class="Nm">
+  <tr>
+    <td><code class="Nm">pkgui</code></td>
+    <td>[<var class="Ar">global-options</var>] <code class="Cm">info</code>
+      <var class="Ar">package</var></td>
+  </tr>
+</table>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="DESCRIPTION"><a class="permalink" href="#DESCRIPTION">DESCRIPTION</a></h2>
+<p class="Pp"><code class="Nm">pkgui</code> (PkGUI) is a native Rust and
+    <a class="Xr" aria-label="egui, section 3">egui(3)</a> desktop software
+    manager and command-line utility built on top of FreeBSD
+    <a class="Xr" aria-label="pkg, section 8">pkg(8)</a>. It tracks every file
+    installed by managed packages using atomic JSON manifests, classifying paths
+    into exclusive (<b class="Sy">NOVOS</b>) and shared
+    (<b class="Sy">PARTILHADOS</b>) resources while strictly protecting user
+    files inside <code class="Ev">$HOME</code>.</p>
+<p class="Pp">When invoked without a subcommand, <code class="Nm">pkgui</code>
+    starts the graphical desktop interface.</p>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="OPTIONS"><a class="permalink" href="#OPTIONS">OPTIONS</a></h2>
+<p class="Pp">The following global options apply to both GUI startup and CLI
+    subcommands:</p>
+<dl class="Bl-tag">
+  <dt id="dry-run"><a class="permalink" href="#dry-run"><code class="Fl">--dry-run</code></a></dt>
+  <dd>Simulate package operations via &#x2018;<code class="Li">pkg
+      -n</code>&#x2019; without altering installed packages, system files, or
+      JSON manifests.</dd>
+  <dt id="elevate"><a class="permalink" href="#elevate"><code class="Fl">--elevate</code></a>
+    <var class="Ar">mode</var></dt>
+  <dd>Select privilege escalation backend for write operations. Supported values
+      are: <code class="Cm">auto</code> (default; prefers
+      <a class="Xr" aria-label="pkexec, section 1">pkexec(1)</a>, then
+      <a class="Xr" aria-label="doas, section 1">doas(1)</a>, then
+      <a class="Xr" aria-label="sudo, section 8">sudo(8)</a>),
+      <code class="Cm">root</code>, <code class="Cm">pkexec</code>,
+      <code class="Cm">doas</code>, and <code class="Cm">sudo</code>.</dd>
+  <dt id="manifest-dir"><a class="permalink" href="#manifest-dir"><code class="Fl">--manifest-dir</code></a>
+    <var class="Ar">dir</var></dt>
+  <dd>Override the directory where package manifest
+      <span class="Pa">*.json</span> files are read and written.</dd>
+  <dt id="tema"><a class="permalink" href="#tema"><code class="Fl">--tema</code></a>
+    <var class="Ar">theme</var></dt>
+  <dd>Select initial GUI appearance: <code class="Cm">claro</code> (light),
+      <code class="Cm">escuro</code> (dark), or <code class="Cm">sistema</code>
+      (system).</dd>
+</dl>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="COMMANDS"><a class="permalink" href="#COMMANDS">COMMANDS</a></h2>
+<dl class="Bl-tag">
+  <dt id="gui"><a class="permalink" href="#gui"><code class="Cm">gui</code></a></dt>
+  <dd>Start the graphical <a class="Xr" aria-label="egui, section 3">egui(3)</a>
+      interface (default action when no subcommand is specified).</dd>
+  <dt id="install"><a class="permalink" href="#install"><code class="Cm">install</code></a>
+    <var class="Ar">package</var> [<code class="Fl">--home-config</code>
+    <var class="Ar">pattern ...</var>]</dt>
+  <dd>Install <var class="Ar">package</var> via
+      <a class="Xr" aria-label="pkg-install, section 8">pkg-install(8)</a>,
+      inspect its installed files, classify <b class="Sy">NOVOS</b> vs
+      <b class="Sy">PARTILHADOS</b> entries, record optional relative
+      <code class="Ev">$HOME</code> configuration patterns, and write the
+      updated JSON manifest atomically.</dd>
+  <dt id="remove"><a class="permalink" href="#remove"><code class="Cm">remove</code></a>
+    <var class="Ar">package</var></dt>
+  <dd>Analyze reverse dependencies and cascade removal impact, plan safe removal
+      preserving <b class="Sy">PARTILHADOS</b> and <code class="Ev">$HOME</code>
+      paths, and execute <a class="Xr" aria-label="pkg-delete, section
+      8">pkg-delete(8)</a>.</dd>
+  <dt id="set-auto"><a class="permalink" href="#set-auto"><code class="Cm">set-auto</code></a>
+    <var class="Ar">package</var> [<code class="Fl">--auto</code>]</dt>
+  <dd>Change the <a class="Xr" aria-label="pkg, section 8">pkg(8)</a> automatic
+      flag for an installed package. By default sets manual mode
+      (&#x2018;<code class="Li">pkg set -y -A 0</code>&#x2019;), protecting the
+      package from <a class="Xr" aria-label="pkg-autoremove, section
+      8">pkg-autoremove(8)</a>. Pass <code class="Fl">--auto</code> to mark it
+      as an automatic dependency (&#x2018;<code class="Li">pkg set -y -A
+      1</code>&#x2019;).</dd>
+  <dt id="info"><a class="permalink" href="#info"><code class="Cm">info</code></a>
+    <var class="Ar">package</var></dt>
+  <dd>Display the recorded JSON manifest for <var class="Ar">package</var>
+      (showing <b class="Sy">NOVOS</b>, <b class="Sy">PARTILHADOS</b> with
+      &#x2018;<code class="Li">referenced_by</code>&#x2019;, and protected
+      <code class="Ev">$HOME</code> entries).</dd>
+</dl>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="GRAPHICAL_INTERFACE"><a class="permalink" href="#GRAPHICAL_INTERFACE">GRAPHICAL
+  INTERFACE</a></h2>
+<section class="Ss">
+<h3 class="Ss" id="Top_Bar"><a class="permalink" href="#Top_Bar">Top
+  Bar</a></h3>
+<p class="Pp">Provides unified live search across package names, descriptions,
+    Ports origins, installed binaries/files, direct dependencies, and optional
+    <a class="Xr" aria-label="pkg-provides, section 8">pkg-provides(8)</a>
+    catalog results, alongside the <code class="Cm">Dry-run</code> toggle,
+    <code class="Cm">Refresh</code>, <code class="Cm">Update All</code>
+    (&#x2018;<code class="Li">pkg update</code>&#x2019;),
+    <code class="Cm">Upgrade All</code> (&#x2018;<code class="Li">pkg upgrade
+    -y</code>&#x2019;), and instant theme switcher.</p>
+</section>
+<section class="Ss">
+<h3 class="Ss" id="Left_Sidebar"><a class="permalink" href="#Left_Sidebar">Left
+  Sidebar</a></h3>
+<p class="Pp">Organized into three blocks:</p>
+<ul class="Bl-bullet Bl-compact">
+  <li>Views: <code class="Cm">Installed</code> (sorted newest first),
+      <code class="Cm">Available</code>, <code class="Cm">Updates</code>, and
+      <code class="Cm">Orphans</code> (with <code class="Cm">Remove All
+      Orphans</code>).</li>
+  <li>Contextual package actions: <code class="Cm">Install</code>,
+      <code class="Cm">Remove</code>, <code class="Cm">Reinstall</code>,
+      <code class="Cm">Mark Manual / Mark Auto</code>, and
+      <code class="Cm">Manifest</code>.</li>
+  <li>Application controls: <code class="Cm">Preferences</code> and
+      <code class="Cm">Quit</code>.</li>
+</ul>
+</section>
+<section class="Ss">
+<h3 class="Ss" id="Package_Details_&amp;_Local_Manual_Viewer"><a class="permalink" href="#Package_Details_&amp;_Local_Manual_Viewer">Package
+  Details &amp; Local Manual Viewer</a></h3>
+<p class="Pp">Double-clicking any package opens its Details dialog with
+    metadata, clickable dependencies, reverse dependencies, and manifest
+    breakdown. For installed packages, the footer provides two rows of actions:
+    <code class="Cm">Mark Manual / Mark Auto</code> and <code class="Cm">Manual
+    (man)</code> on the top row; <code class="Cm">Cancel</code>,
+    <code class="Cm">Reinstall</code>, and <code class="Cm">Remove</code> on the
+    bottom row. The <code class="Cm">Manual (man)</code> button is available
+    exclusively for installed packages and opens an offline FreeBSD
+    <a class="Xr" aria-label="man, section 1">man(1)</a> reader showing the
+    package's own manual pages as well as local system commands (such as
+    <a class="Xr" aria-label="uname, section 1">uname(1)</a>,
+    <a class="Xr" aria-label="nc, section 1">nc(1)</a>,
+    <a class="Xr" aria-label="pkg, section 8">pkg(8)</a>, or
+    <code class="Nm">pkgui</code>).</p>
+</section>
+<section class="Ss">
+<h3 class="Ss" id="Manifest_&amp;_Preferences_Dialogs"><a class="permalink" href="#Manifest_&amp;_Preferences_Dialogs">Manifest
+  &amp; Preferences Dialogs</a></h3>
+<p class="Pp">The <code class="Cm">Manifest</code> dialog lists recorded
+    manifests newest-first, lets you filter by package/path and category
+    (<code class="Cm">All</code>, <code class="Cm">NOVOS</code>,
+    <code class="Cm">PARTILHADOS</code>, <code class="Cm">$HOME</code>), and
+    register already-installed packages on demand. The
+    <code class="Cm">Preferences</code> dialog configures appearance and
+    interface language via a dynamic selector reading GNU gettext catalogs
+    directly from <span class="Pa">po/*.po</span> (including
+    <code class="Cm">en_US</code>, <code class="Cm">pt_PT</code>,
+    <code class="Cm">de</code>, <code class="Cm">es</code>,
+    <code class="Cm">fr</code>, <code class="Cm">it</code>, and
+    <code class="Cm">pl</code>). Pressing &#x27E8;Esc&#x27E9; closes the topmost
+    open modal dialog.</p>
+</section>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="MANIFEST_TRACKING"><a class="permalink" href="#MANIFEST_TRACKING">MANIFEST
+  TRACKING</a></h2>
+<p class="Pp">Every resource path installed by a package is stored as a
+    canonical path:</p>
+<dl class="Bl-tag Bl-compact">
+  <dt id="NOVOS"><a class="permalink" href="#NOVOS"><b class="Sy">NOVOS</b></a></dt>
+  <dd>Paths exclusively owned by a single package
+      (&#x2018;<code class="Li">referenced_by.len() == 1</code>&#x2019;).</dd>
+  <dt id="PARTILHADOS"><a class="permalink" href="#PARTILHADOS"><b class="Sy">PARTILHADOS</b></a></dt>
+  <dd>Paths referenced by multiple installed packages; automatically promoted on
+      collision and preserved until the last owner is removed.</dd>
+  <dt id="$HOME"><a class="permalink" href="#$HOME"><b class="Sy">$HOME</b></a></dt>
+  <dd>User configuration paths under <code class="Ev">$HOME</code> are never
+      deleted automatically during removal.</dd>
+</dl>
+<p class="Pp">Critical FreeBSD packages (&#x2018;<code class="Li">pkg,
+    AppStream, xorg, xfce4</code>&#x2019;) are protected against accidental
+    removal, and cascade removals affecting sensitive desktop or driver packages
+    (&#x2018;<code class="Li">nvidia*, xfce*, xorg*, drm-*, mesa-*,
+    wayland</code>&#x2019;) require explicit confirmation.</p>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="ENVIRONMENT"><a class="permalink" href="#ENVIRONMENT">ENVIRONMENT</a></h2>
+<dl class="Bl-tag">
+  <dt id="PKGUI_PKG_BIN"><a class="permalink" href="#PKGUI_PKG_BIN"><code class="Ev">PKGUI_PKG_BIN</code></a></dt>
+  <dd>Override path to the <a class="Xr" aria-label="pkg, section 8">pkg(8)</a>
+      binary.</dd>
+  <dt id="PKGUI_PKEXEC_BIN"><a class="permalink" href="#PKGUI_PKEXEC_BIN"><code class="Ev">PKGUI_PKEXEC_BIN</code></a></dt>
+  <dd>Override path to the <a class="Xr" aria-label="pkexec, section
+      1">pkexec(1)</a> graphical elevation helper.</dd>
+  <dt id="PKGUI_LOCALEDIR"><a class="permalink" href="#PKGUI_LOCALEDIR"><code class="Ev">PKGUI_LOCALEDIR</code></a></dt>
+  <dd>Custom directory containing compiled GNU gettext
+      <span class="Pa">LC_MESSAGES/pkgui.mo</span> catalogs.</dd>
+  <dt id="PKGUI_PODIR"><a class="permalink" href="#PKGUI_PODIR"><code class="Ev">PKGUI_PODIR</code></a></dt>
+  <dd>Custom directory containing runtime <span class="Pa">*.po</span> catalogs
+      loaded dynamically by the language selector.</dd>
+  <dt id="PKGUI_DEBUG_KEYS"><a class="permalink" href="#PKGUI_DEBUG_KEYS"><code class="Ev">PKGUI_DEBUG_KEYS</code></a></dt>
+  <dd>When set to &#x2018;<code class="Li">1</code>&#x2019;, logs keyboard
+      events received by <a class="Xr" aria-label="egui, section 3">egui(3)</a>
+      to standard error for X11/Wayland troubleshooting.</dd>
+  <dt id="XDG_DATA_HOME"><a class="permalink" href="#XDG_DATA_HOME"><code class="Ev">XDG_DATA_HOME</code></a>,
+    <code class="Ev">XDG_CONFIG_HOME</code></dt>
+  <dd>Standard XDG base directories for manifest storage and saved
+    settings.</dd>
+</dl>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="FILES"><a class="permalink" href="#FILES">FILES</a></h2>
+<dl class="Bl-tag">
+  <dt><span class="Pa">~/.local/share/pkgui/manifests/*.json</span></dt>
+  <dd>Per-package manifest files when running as a regular user.</dd>
+  <dt><span class="Pa">/var/db/pkgtrace/manifests/*.json</span></dt>
+  <dd>System manifest directory when running as
+      &#x2018;<code class="Li">root</code>&#x2019;.</dd>
+  <dt><span class="Pa">~/.config/pkgui/settings.conf</span></dt>
+  <dd>Saved GUI theme and language preferences.</dd>
+  <dt><span class="Pa">/usr/local/share/pkgui/po/*.po</span></dt>
+  <dd>Optional system directory for dynamic GNU gettext
+      <span class="Pa">.po</span> catalogs.</dd>
+</dl>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="EXAMPLES"><a class="permalink" href="#EXAMPLES">EXAMPLES</a></h2>
+<p class="Pp">Start the GUI in dry-run simulation mode:</p>
+<p class="Pp"></p>
+<div class="Bd Bd-indent"><code class="Li">pkgui --dry-run</code></div>
+<p class="Pp">Simulate installing &#x2018;<code class="Li">dosbox</code>&#x2019;
+    via <a class="Xr" aria-label="doas, section 1">doas(1)</a>:</p>
+<p class="Pp"></p>
+<div class="Bd Bd-indent"><code class="Li">pkgui --dry-run --elevate doas
+  install dosbox</code></div>
+<p class="Pp">Protect an automatic dependency from
+    <a class="Xr" aria-label="pkg-autoremove, section
+  8">pkg-autoremove(8)</a>:</p>
+<p class="Pp"></p>
+<div class="Bd Bd-indent"><code class="Li">pkgui set-auto
+  wireplumber</code></div>
+<p class="Pp">Install this manual page on FreeBSD:</p>
+<p class="Pp"></p>
+<div class="Bd Bd-indent"><code class="Li">doas install -m 0644 man/pkgui.1
+  /usr/local/share/man/man1/pkgui.1</code></div>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="SEE_ALSO"><a class="permalink" href="#SEE_ALSO">SEE
+  ALSO</a></h2>
+<p class="Pp"><a class="Xr" aria-label="apropos, section 1">apropos(1)</a>,
+    <a class="Xr" aria-label="doas, section 1">doas(1)</a>,
+    <a class="Xr" aria-label="man, section 1">man(1)</a>,
+    <a class="Xr" aria-label="pkexec, section 1">pkexec(1)</a>,
+    <a class="Xr" aria-label="pkg, section 8">pkg(8)</a>,
+    <a class="Xr" aria-label="pkg-delete, section 8">pkg-delete(8)</a>,
+    <a class="Xr" aria-label="pkg-info, section 8">pkg-info(8)</a>,
+    <a class="Xr" aria-label="pkg-install, section 8">pkg-install(8)</a>,
+    <a class="Xr" aria-label="pkg-query, section 8">pkg-query(8)</a>,
+    <a class="Xr" aria-label="pkg-set, section 8">pkg-set(8)</a>,
+    <a class="Xr" aria-label="sudo, section 8">sudo(8)</a></p>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="AUTHORS"><a class="permalink" href="#AUTHORS">AUTHORS</a></h2>
+<p class="Pp">PkGUI Project for FreeBSD.</p>
+</section>
+</main>
+<div class="foot" role="doc-pagefooter" aria-label="Manual footer
+  line"><span class="foot-left">FreeBSD</span> <span class="foot-date">November
+  27, 2026</span> <span class="foot-right">PKGUI(1)</span></div>
+</body>
+</html>

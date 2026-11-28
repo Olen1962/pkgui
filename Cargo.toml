@@ -1,16 +1,26 @@
+[workspace]
+members = [
+    ".",
+    "libs/egui_tema_base",
+]
+resolver = "2"
+
 [package]
 name = "pkgui"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
-authors = ["Olen1962"]
-description = "Software Manager para BSD com ferramentas nativas"
-license = "MIT"
-readme = "README.md"
+description = "Gestor gráfico em egui e auditor de manifestos NOVOS/PARTILHADOS para o pkg do FreeBSD."
+license = "BSD-2-Clause"
 
 [dependencies]
-gtk4 = "0.8"
-glib = "0.19"
-
-[profile.release]
-opt-level = 2
-lto = true
+egui_tema_base = { path = "libs/egui_tema_base", features = ["egui"] }
+eframe = "0.31"
+egui = "0.31"
+egui-phosphor = "0.9"
+clap = { version = "4.5", features = ["derive"] }
+gettext-rs = { version = "0.7", features = ["gettext-system"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+chrono = { version = "0.4", features = ["serde"] }
+libc = "0.2"

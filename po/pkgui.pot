@@ -1,0 +1,346 @@
+# Template de tradução GNU gettext para o PkGUI (FreeBSD)
+msgid ""
+msgstr ""
+"Project-Id-Version: pkgui 0.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 00:00+0000\n"
+"PO-Revision-Date: 2026-11-27 00:00+0000\n"
+"Language: \n"
+"X-Language-Name: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Search packages..."
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+msgid "Update All"
+msgstr ""
+
+msgid "Upgrade All"
+msgstr ""
+
+msgid "Light"
+msgstr ""
+
+msgid "Dark"
+msgstr ""
+
+msgid "System"
+msgstr ""
+
+msgid "Installed"
+msgstr ""
+
+msgid "Available"
+msgstr ""
+
+msgid "Updates"
+msgstr ""
+
+msgid "Orphans"
+msgstr ""
+
+msgid "Installed Packages"
+msgstr ""
+
+msgid "Available Packages"
+msgstr ""
+
+msgid "Available Updates"
+msgstr ""
+
+msgid "Orphan Packages"
+msgstr ""
+
+msgid "Search Results"
+msgstr ""
+
+msgid "Remove All Orphans"
+msgstr ""
+
+msgid "Install"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Reinstall"
+msgstr ""
+
+msgid "Manifest"
+msgstr ""
+
+msgid "Mark Manual"
+msgstr ""
+
+msgid "Mark Auto"
+msgstr ""
+
+msgid "Preferences"
+msgstr ""
+
+msgid "Quit"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Orphan"
+msgstr ""
+
+msgid "Auto"
+msgstr ""
+
+msgid "Manual"
+msgstr ""
+
+msgid "1 click: select · Double click: open details"
+msgstr ""
+
+msgid "1 click: select · Double click: details · first 200"
+msgstr ""
+
+msgid "No packages found."
+msgstr ""
+
+msgid "Search in Available"
+msgstr ""
+
+msgid "Installed_badge"
+msgstr ""
+
+msgid "Not installed"
+msgstr ""
+
+msgid "Automatic dependency"
+msgstr ""
+
+msgid "Explicitly installed"
+msgstr ""
+
+msgid "Origin"
+msgstr ""
+
+msgid "Categories"
+msgstr ""
+
+msgid "Maintainer"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Architecture"
+msgstr ""
+
+msgid "Size"
+msgstr ""
+
+msgid "Website"
+msgstr ""
+
+msgid "Install mode"
+msgstr ""
+
+msgid "Dependencies"
+msgstr ""
+
+msgid "No dependencies."
+msgstr ""
+
+msgid "Reverse dependencies"
+msgstr ""
+
+msgid "No packages depend on this one."
+msgstr ""
+
+msgid "Package Manifest"
+msgstr ""
+
+msgid "No manifest recorded for this package yet."
+msgstr ""
+
+msgid "Register Manifest Now"
+msgstr ""
+
+msgid "Protected Package"
+msgstr ""
+
+msgid "Simulate Removal"
+msgstr ""
+
+msgid "Simulate Install"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "... and {count} more NOVOS files"
+msgstr ""
+
+msgid "protected"
+msgstr ""
+
+msgid "Storage: {path}"
+msgstr ""
+
+msgid "Register {name}"
+msgstr ""
+
+msgid "Filter package or path..."
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "No manifests recorded yet."
+msgstr ""
+
+msgid "Manifests are created automatically when installing a package via PkGUI or pkgui install."
+msgstr ""
+
+msgid "Appearance"
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "Remove {name}"
+msgstr ""
+
+msgid "Confirm Removal"
+msgstr ""
+
+msgid "Are you sure you want to remove '{name}'?"
+msgstr ""
+
+msgid "Removing (NOVOS): {novos} · Preserved (PARTILHADOS): {part} · $HOME intact: {home}"
+msgstr ""
+
+msgid "Cascade removal warning!"
+msgstr ""
+
+msgid "pkg delete will also remove {count} reverse-dependent package(s):"
+msgstr ""
+
+msgid "Critical desktop/driver packages affected:"
+msgstr ""
+
+msgid "I understand the cascade impact and want to continue"
+msgstr ""
+
+msgid "Tip: To protect a dependency from pkg autoremove, mark it as Manual (pkg set -A 0)."
+msgstr ""
+
+msgid "Elapsed time: {secs}s"
+msgstr ""
+
+msgid "Loading available packages..."
+msgstr ""
+
+msgid "Querying FreeBSD repository catalog..."
+msgstr ""
+
+msgid "Synchronizing FreeBSD repositories..."
+msgstr ""
+
+msgid "Repositories synchronized."
+msgstr ""
+
+msgid "Upgrading all packages..."
+msgstr ""
+
+msgid "Packages upgraded successfully."
+msgstr ""
+
+msgid "Installing {name}..."
+msgstr ""
+
+msgid "Simulating installation of {name}..."
+msgstr ""
+
+msgid "Reinstalling {name}..."
+msgstr ""
+
+msgid "Removing {name}..."
+msgstr ""
+
+msgid "Simulating removal of {name}..."
+msgstr ""
+
+msgid "Removing orphan packages..."
+msgstr ""
+
+msgid "Orphan packages removed."
+msgstr ""
+
+msgid "{name} marked as Manual (automatic=0)."
+msgstr ""
+
+msgid "{name} marked as Automatic (automatic=1)."
+msgstr ""
+
+msgid "Manifest registered for {name}: {novos} NOVOS, {part} PARTILHADOS."
+msgstr ""
+
+msgid "{name} is essential for the system and cannot be removed."
+msgstr ""
+
+msgid "{name} removed."
+msgstr ""
+
+msgid "Reads language catalogs directly from po/*.po"
+msgstr ""
+
+msgid "Manual (man)"
+msgstr ""
+
+msgid "System command (e.g. uname, nc)..."
+msgstr ""
+
+msgid "Open"
+msgstr ""
+
+msgid "Filter in manual..."
+msgstr ""
+
+msgid "No manual pages found in this package."
+msgstr ""
+
+msgid "No matching lines in this manual."
+msgstr ""
+
+msgid "Invalid manual query: '{query}'"
+msgstr ""
+
+msgid "No local manual page installed for '{title}'."
+msgstr ""
+
+msgid "Related local manual entries:"
+msgstr ""
+
+msgid "Simulation"
+msgstr ""
+
+msgid "Simulate Reinstall"
+msgstr ""
+
+msgid "Update"
+msgstr ""
+
+msgid "Simulate Update"
+msgstr ""
+
+msgid "[Simulation] {action}"
+msgstr ""
+

@@ -3,10 +3,13 @@
 *.orig
 .DS_Store
 
-# Ficheiros temporários de editores (ex: VS Code, Neovim, Emacs)
+# Editores
 .vscode/
 .idea/
 *~
 *.swp
 *.swo
 
+# Temporários
+*.tmp
+*.log

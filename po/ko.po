@@ -1,0 +1,347 @@
+# Tradução do PkGUI (한국어)
+msgid ""
+msgstr ""
+"Project-Id-Version: pkgui 0.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 00:00+0000\n"
+"PO-Revision-Date: 2026-11-27 00:00+0000\n"
+"Language: ko\n"
+"X-Language-Name: 한국어\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Search packages..."
+msgstr "패키지, 실행 파일(예: wpctl) 또는 의존성 검색..."
+
+msgid "Refresh"
+msgstr "새로고침"
+
+msgid "Update All"
+msgstr "목록 업데이트"
+
+msgid "Upgrade All"
+msgstr "모두 업그레이드"
+
+msgid "Light"
+msgstr "라이트"
+
+msgid "Dark"
+msgstr "다크"
+
+msgid "System"
+msgstr "시스템"
+
+msgid "Installed"
+msgstr "설치됨"
+
+msgid "Available"
+msgstr "사용 가능"
+
+msgid "Updates"
+msgstr "업데이트"
+
+msgid "Orphans"
+msgstr "고아 패키지"
+
+msgid "Installed Packages"
+msgstr "설치된 패키지"
+
+msgid "Available Packages"
+msgstr "사용 가능한 패키지"
+
+msgid "Available Updates"
+msgstr "사용 가능한 업데이트"
+
+msgid "Orphan Packages"
+msgstr "고아 패키지"
+
+msgid "Search Results"
+msgstr "검색 결과"
+
+msgid "Remove All Orphans"
+msgstr "모든 고아 패키지 제거"
+
+msgid "Install"
+msgstr "설치"
+
+msgid "Remove"
+msgstr "제거"
+
+msgid "Reinstall"
+msgstr "재설치"
+
+msgid "Manifest"
+msgstr "매니페스트"
+
+msgid "Mark Manual"
+msgstr "수동으로 표시"
+
+msgid "Mark Auto"
+msgstr "자동으로 표시"
+
+msgid "Preferences"
+msgstr "환경설정"
+
+msgid "Quit"
+msgstr "종료"
+
+msgid "Name"
+msgstr "이름"
+
+msgid "Description"
+msgstr "설명"
+
+msgid "Orphan"
+msgstr "고아"
+
+msgid "Auto"
+msgstr "자동"
+
+msgid "Manual"
+msgstr "수동"
+
+msgid "1 click: select · Double click: open details"
+msgstr "클릭: 선택 · 더블 클릭: 상세 정보"
+
+msgid "1 click: select · Double click: details · first 200"
+msgstr "클릭: 선택 · 더블 클릭: 상세 정보 · 상위 200개"
+
+msgid "No packages found."
+msgstr "패키지를 찾을 수 없습니다."
+
+msgid "Search in Available"
+msgstr "사용 가능 목록에서 검색"
+
+msgid "Installed_badge"
+msgstr "✔ 설치됨"
+
+msgid "Not installed"
+msgstr "설치되지 않음"
+
+msgid "Automatic dependency"
+msgstr "자동 의존성 (Auto)"
+
+msgid "Explicitly installed"
+msgstr "수동 설치됨 (Manual)"
+
+msgid "Origin"
+msgstr "원본 경로"
+
+msgid "Categories"
+msgstr "카테고리"
+
+msgid "Maintainer"
+msgstr "관리자"
+
+msgid "License"
+msgstr "라이선스"
+
+msgid "Architecture"
+msgstr "아키텍처"
+
+msgid "Size"
+msgstr "크기"
+
+msgid "Website"
+msgstr "웹사이트"
+
+msgid "Install mode"
+msgstr "설치 모드"
+
+msgid "Dependencies"
+msgstr "의존성"
+
+msgid "No dependencies."
+msgstr "의존성 없음."
+
+msgid "Reverse dependencies"
+msgstr "역의존성"
+
+msgid "No packages depend on this one."
+msgstr "이 패키지에 의존하는 패키지가 없습니다."
+
+msgid "Package Manifest"
+msgstr "패키지 매니페스트"
+
+msgid "No manifest recorded for this package yet."
+msgstr "아직 이 패키지의 매니페스트가 기록되지 않았습니다."
+
+msgid "Register Manifest Now"
+msgstr "지금 매니페스트 등록"
+
+msgid "Protected Package"
+msgstr "보호된 패키지"
+
+msgid "Simulate Removal"
+msgstr "제거 시뮬레이션"
+
+msgid "Simulate Install"
+msgstr "설치 시뮬레이션"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Close"
+msgstr "닫기"
+
+msgid "... and {count} more NOVOS files"
+msgstr "... 외 {count}개의 NOVOS 파일"
+
+msgid "protected"
+msgstr "보호됨"
+
+msgid "Storage: {path}"
+msgstr "저장 경로: {path}"
+
+msgid "Register {name}"
+msgstr "{name} 등록"
+
+msgid "Filter package or path..."
+msgstr "패키지 또는 경로 필터..."
+
+msgid "All"
+msgstr "전체"
+
+msgid "No manifests recorded yet."
+msgstr "아직 기록된 매니페스트가 없습니다."
+
+msgid "Manifests are created automatically when installing a package via PkGUI or pkgui install."
+msgstr "PkGUI 또는 `pkgui install`로 패키지를 설치하면 매니페스트가 자동으로 생성됩니다."
+
+msgid "Appearance"
+msgstr "모양"
+
+msgid "Language"
+msgstr "언어"
+
+msgid "Remove {name}"
+msgstr "{name} 제거"
+
+msgid "Confirm Removal"
+msgstr "제거 확인"
+
+msgid "Are you sure you want to remove '{name}'?"
+msgstr "'{name}' 패키지를 제거하시겠습니까?"
+
+msgid "Removing (NOVOS): {novos} · Preserved (PARTILHADOS): {part} · $HOME intact: {home}"
+msgstr "제거(NOVOS): {novos} · 보존(PARTILHADOS): {part} · $HOME 유지: {home}"
+
+msgid "Cascade removal warning!"
+msgstr "연쇄 제거 경고!"
+
+msgid "pkg delete will also remove {count} reverse-dependent package(s):"
+msgstr "`pkg delete`가 역의존 패키지 {count}개도 함께 연쇄 제거합니다:"
+
+msgid "Critical desktop/driver packages affected:"
+msgstr "영향받는 주요 데스크톱/드라이버 패키지:"
+
+msgid "I understand the cascade impact and want to continue"
+msgstr "연쇄 제거 영향을 이해했으며 계속 진행합니다"
+
+msgid "Tip: To protect a dependency from pkg autoremove, mark it as Manual (pkg set -A 0)."
+msgstr "팁: `pkg autoremove`로부터 의존성을 보호하려면 수동으로 표시(`pkg set -A 0`)하세요."
+
+msgid "Elapsed time: {secs}s"
+msgstr "경과 시간: {secs}초"
+
+msgid "Loading available packages..."
+msgstr "사용 가능한 패키지 불러오는 중..."
+
+msgid "Querying FreeBSD repository catalog..."
+msgstr "FreeBSD 저장소 카탈로그 조회 중 (`pkg rquery`)..."
+
+msgid "Synchronizing FreeBSD repositories..."
+msgstr "FreeBSD 저장소 동기화 중..."
+
+msgid "Repositories synchronized."
+msgstr "저장소 동기화 완료."
+
+msgid "Upgrading all packages..."
+msgstr "모든 패키지 업그레이드 중..."
+
+msgid "Packages upgraded successfully."
+msgstr "패키지가 성공적으로 업그레이드되었습니다."
+
+msgid "Installing {name}..."
+msgstr "{name} 설치 중..."
+
+msgid "Simulating installation of {name}..."
+msgstr "{name} 설치 시뮬레이션 중..."
+
+msgid "Reinstalling {name}..."
+msgstr "{name} 재설치 중..."
+
+msgid "Removing {name}..."
+msgstr "{name} 제거 중..."
+
+msgid "Simulating removal of {name}..."
+msgstr "{name} 제거 시뮬레이션 중..."
+
+msgid "Removing orphan packages..."
+msgstr "고아 패키지 제거 중..."
+
+msgid "Orphan packages removed."
+msgstr "고아 패키지가 제거되었습니다."
+
+msgid "{name} marked as Manual (automatic=0)."
+msgstr "{name} 패키지를 수동(automatic=0)으로 표시했습니다."
+
+msgid "{name} marked as Automatic (automatic=1)."
+msgstr "{name} 패키지를 자동(automatic=1)으로 표시했습니다."
+
+msgid "Manifest registered for {name}: {novos} NOVOS, {part} PARTILHADOS."
+msgstr "{name} 매니페스트 등록됨: {novos} NOVOS, {part} PARTILHADOS."
+
+msgid "{name} is essential for the system and cannot be removed."
+msgstr "{name} 패키지는 시스템 필수 요소이므로 제거할 수 없습니다."
+
+msgid "{name} removed."
+msgstr "{name} 제거됨."
+
+msgid "Reads language catalogs directly from po/*.po"
+msgstr "po/*.po에서 언어 카탈로그를 직접 읽어옵니다"
+
+msgid "Manual (man)"
+msgstr "매뉴얼 (man)"
+
+msgid "System command (e.g. uname, nc)..."
+msgstr "시스템 명령어 (예: uname, nc)..."
+
+msgid "Open"
+msgstr "열기"
+
+msgid "Filter in manual..."
+msgstr "매뉴얼 내 검색..."
+
+msgid "No manual pages found in this package."
+msgstr "이 패키지에 포함된 man 페이지가 없습니다. 위에서 로컬 명령어(예: uname, nc)를 조회할 수 있습니다."
+
+msgid "No matching lines in this manual."
+msgstr "이 매뉴얼에서 일치하는 줄을 찾을 수 없습니다."
+
+msgid "Invalid manual query: '{query}'"
+msgstr "잘못된 매뉴얼 질의: '{query}'"
+
+msgid "No local manual page installed for '{title}'."
+msgstr "'{title}'에 대한 로컬 man 페이지가 설치되어 있지 않습니다."
+
+msgid "Related local manual entries:"
+msgstr "관련된 로컬 매뉴얼 항목:"
+
+msgid "Simulation"
+msgstr "시뮬레이션"
+
+msgid "Simulate Reinstall"
+msgstr "재설치 시뮬레이션"
+
+msgid "Update"
+msgstr "업데이트"
+
+msgid "Simulate Update"
+msgstr "업데이트 시뮬레이션"
+
+msgid "[Simulation] {action}"
+msgstr "[시뮬레이션] {action}"
+
